@@ -50,7 +50,10 @@ class KiemTra(unittest.TestCase):
 
     def test_so_sanh(self):
         ds = json.loads((GOC / "web/data/so-sanh.json").read_text("utf-8"))
-        nguon = {"chinh_thuc", "toan_van", "phan_tich", "chua"}
+        nguon = {"chinh_thuc", "toan_van", "phan_tich", "tai_lieu_bo", "chua"}
+        ids = {x["id"] for x in ds}
+        for v in json.loads((GOC / "web/data/van-ban.json").read_text("utf-8")):
+            self.assertIn(v.get("so_sanh", ds[0]["id"]), ids)
         for luat in ds:
             date.fromisoformat(luat["hieu_luc"])
             for x in luat["so_sanh"]:

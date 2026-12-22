@@ -107,7 +107,7 @@ function ve(){
     const li=el("li"),a=el("div"),b=el("div","ben");
     a.append(el("p","ten",v.ten),el("p","phu",[v.loai,v.so_hieu,v.co_quan,v.linh_vuc.join(", ")].filter(Boolean).join(" · ")));
     if(v.ghi_chu)a.append(el("p","phu",v.ghi_chu));
-    const p=el("p","phu");p.append(lk(v.nguon,"Xem nguồn"));if(v.so_sanh){const c=el("a","","So sánh với luật cũ");c.href="so-sanh.html?luat="+encodeURIComponent(v.so_sanh);p.append(" · ",c)}if(v.tep)p.append(" · ",lk(v.tep,"Tệp PDF"));a.append(p);
+    const p=el("p","phu");p.append(lk(v.nguon,"Xem nguồn"));if(v.so_sanh){const c=el("a","","Xem so sánh");c.href="so-sanh.html?luat="+encodeURIComponent(v.so_sanh);p.append(" · ",c)}if(v.tep)p.append(" · ",lk(v.tep,"Tệp PDF"));a.append(p);
     b.append(el("span","nhan "+v.tt,NHAN[v.tt]),el("p","","Ban hành: "+vn(v.ngay_ban_hanh)));
     if(v.ngay_hieu_luc)b.append(el("p","","Hiệu lực: "+vn(v.ngay_hieu_luc)));
     if(v.ngay_het_hieu_luc)b.append(el("p","","Hết hiệu lực: "+vn(v.ngay_het_hieu_luc)));

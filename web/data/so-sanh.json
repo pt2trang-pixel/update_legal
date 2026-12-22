@@ -959,5 +959,659 @@
     "nguon": "chinh_thuc"
    }
   ]
+ },
+ {
+  "id": "xay-dung",
+  "ten": "Luật Xây dựng",
+  "cu": "Luật Xây dựng 50/2014/QH13 (sửa đổi 2020)",
+  "moi": "Luật Xây dựng 135/2025/QH15",
+  "hieu_luc": "2026-07-01",
+  "nguon": [
+   {
+    "ten": "Tài liệu giới thiệu luật, Bộ Xây dựng",
+    "url": "https://www.moc.gov.vn/Images/editor/files/Phobienphapluat/2026/Tai%20lieu%20gioi%20thieu%20noi%20dung%20co%20ban%20cua%20Luat%20XD.pdf"
+   },
+   {
+    "ten": "Tổng hợp điểm mới, LuatVietnam",
+    "url": "https://luatvietnam.vn/linh-vuc-khac/tong-hop-diem-moi-cua-luat-xay-dung-2025-883-105959-article.html"
+   },
+   {
+    "ten": "Bài về cấp giấy phép xây dựng 2026",
+    "url": "https://xaydungtruongluy.com/quy-dinh-ve-cap-giay-phep-xay-dung/"
+   }
+  ],
+  "luu_y": "Luật đã có hiệu lực. Khoản 2, khoản 3 Điều 43 (miễn giấy phép) và khoản 3, 4, 5 Điều 95 có hiệu lực sớm từ 01/01/2026. Nội dung lấy từ tài liệu của Bộ và bài phân tích, chưa đối chiếu với bản có chữ ký.",
+  "so_sanh": [
+   {
+    "chu_de": "Miễn giấy phép cho dự án đã thẩm định",
+    "cu": {
+     "dieu": "Điều 89",
+     "noi_dung": "Công trình được miễn khi thiết kế xây dựng triển khai sau thiết kế cơ sở đã được cơ quan chuyên môn thẩm định và đủ điều kiện.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Khoản 2 Điều 43",
+     "noi_dung": "Công trình thuộc dự án đã được cơ quan chuyên môn thẩm định báo cáo nghiên cứu khả thi và đã phê duyệt thì được miễn giấy phép. Phải gửi thông báo khởi công kèm hồ sơ. Công trình còn lại vẫn phải xin phép, thực hiện trực tuyến.",
+     "nguon": "tai_lieu_bo"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Cao",
+    "y_nghia": "Mỗi dự án chỉ qua một lần kiểm soát của cơ quan chuyên môn trước khởi công, rút ngắn đường găng pháp lý.",
+    "viec_can_lam": "Xác định dự án thuộc diện thẩm định báo cáo nghiên cứu khả thi hay diện xin giấy phép ngay từ đầu.",
+    "xac_nhan": null,
+    "hieu_luc": "2026-01-01"
+   },
+   {
+    "chu_de": "Thẩm định thiết kế sau thiết kế cơ sở",
+    "cu": {
+     "dieu": "Luật 50/2014, sửa đổi 2020",
+     "noi_dung": "Cơ quan chuyên môn về xây dựng thẩm định thiết kế triển khai sau thiết kế cơ sở.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Điều 29",
+     "noi_dung": "Bãi bỏ thẩm định tại cơ quan chuyên môn. Chủ đầu tư tự kiểm soát và chịu trách nhiệm.",
+     "nguon": "tai_lieu_bo"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Cao",
+    "y_nghia": "Giảm một thủ tục nhưng tăng trách nhiệm pháp lý của chủ đầu tư về chất lượng thiết kế.",
+    "viec_can_lam": "Bổ sung quy trình thẩm định nội bộ và điều khoản trách nhiệm của tư vấn thiết kế, thẩm tra.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Nội dung thẩm định báo cáo nghiên cứu khả thi",
+    "cu": {
+     "dieu": "Luật 50/2014, sửa đổi 2020",
+     "noi_dung": "Phạm vi thẩm định của cơ quan chuyên môn rộng hơn.",
+     "nguon": "tai_lieu_bo"
+    },
+    "moi": {
+     "dieu": "Cần kiểm tra số điều",
+     "noi_dung": "Cơ quan chuyên môn chỉ kiểm soát an toàn, PCCC, quy chuẩn, tiêu chuẩn, sự phù hợp quy hoạch và kết nối hạ tầng. Phần còn lại do chủ đầu tư hoặc người quyết định đầu tư chịu trách nhiệm.",
+     "nguon": "tai_lieu_bo"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Cao",
+    "y_nghia": "Hồ sơ thẩm định tập trung vào an toàn và quy hoạch.",
+    "viec_can_lam": "Chuẩn bị kỹ phần phù hợp quy hoạch, đấu nối hạ tầng và PCCC.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Sửa chữa, cải tạo công trình",
+    "cu": {
+     "dieu": "Điều 89",
+     "noi_dung": "Có trường hợp được miễn, nhưng nhiều trường hợp phải xin phép.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Khoản 2 Điều 43",
+     "noi_dung": "Miễn giấy phép nếu không đổi công năng, không ảnh hưởng kết cấu chịu lực và bảo đảm PCCC. Phải gửi thông báo kèm hồ sơ.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Cao",
+    "y_nghia": "Thuận lợi cho việc cải tạo mặt bằng bán lẻ, cửa hàng hiện hữu.",
+    "viec_can_lam": "Lập danh mục kiểm tra ba điều kiện trước mỗi đợt cải tạo; lưu bằng chứng đã gửi thông báo.",
+    "xac_nhan": null,
+    "hieu_luc": "2026-01-01"
+   },
+   {
+    "chu_de": "Thời hạn cấp giấy phép xây dựng",
+    "cu": {
+     "dieu": "Điều 102",
+     "noi_dung": "20 ngày với công trình, 15 ngày với nhà ở riêng lẻ.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Điều 54 Nghị định 217/2026/NĐ-CP",
+     "noi_dung": "10 ngày làm việc với công trình, 7 ngày làm việc với nhà ở riêng lẻ; 9 ngày làm việc khi điều chỉnh hoặc cấp phép sửa chữa, cải tạo; 5 ngày làm việc khi gia hạn, cấp lại.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Trung bình",
+    "y_nghia": "Rút ngắn thời gian chờ cấp phép.",
+    "viec_can_lam": "Cập nhật thời lượng thủ tục trong tiến độ dự án.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Thẩm tra thiết kế",
+    "cu": {
+     "dieu": "Cần kiểm tra",
+     "noi_dung": "Chưa đối chiếu được quy định tương ứng.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Khoản 5 Điều 6",
+     "noi_dung": "Bắt buộc với công trình quy mô lớn, kỹ thuật phức tạp hoặc ảnh hưởng lớn đến an toàn, lợi ích cộng đồng và công trình thuộc diện thẩm định thiết kế về PCCC.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Trung bình",
+    "y_nghia": "Phần lớn trung tâm thương mại thuộc diện thẩm định PCCC nên cần thẩm tra thiết kế.",
+    "viec_can_lam": "Đưa chi phí và thời gian thẩm tra vào kế hoạch.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Chứng chỉ năng lực của doanh nghiệp xây dựng",
+    "cu": {
+     "dieu": "Luật 50/2014, sửa đổi 2020",
+     "noi_dung": "Tổ chức phải có điều kiện, chứng chỉ năng lực hoạt động xây dựng.",
+     "nguon": "tai_lieu_bo"
+    },
+    "moi": {
+     "dieu": "Cần kiểm tra số điều",
+     "noi_dung": "Bãi bỏ chứng chỉ năng lực của tổ chức; cắt giảm một số lĩnh vực phải có chứng chỉ hành nghề cá nhân.",
+     "nguon": "tai_lieu_bo"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Trung bình",
+    "y_nghia": "Không còn dùng chứng chỉ năng lực để sàng lọc nhà thầu.",
+    "viec_can_lam": "Tự xây dựng tiêu chí năng lực, kinh nghiệm trong hồ sơ mời thầu.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Bất khả kháng và hoàn cảnh thay đổi cơ bản",
+    "cu": {
+     "dieu": "Luật 50/2014",
+     "noi_dung": "Chưa liệt kê cụ thể.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Điều 13",
+     "noi_dung": "Bất khả kháng gồm thiên tai, hỏa hoạn, dịch bệnh, tình trạng khẩn cấp, đình công, cấm vận, phát hiện cổ vật. Hoàn cảnh thay đổi cơ bản gồm thay đổi chính sách, pháp luật và địa chất bất thường không lường trước.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Cao",
+    "y_nghia": "Có căn cứ rõ hơn để điều chỉnh giá, tiến độ hợp đồng khi chính sách thay đổi.",
+    "viec_can_lam": "Rà soát điều khoản bất khả kháng, điều chỉnh hợp đồng trong mẫu hợp đồng xây dựng.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Quản lý trật tự xây dựng",
+    "cu": {
+     "dieu": "Cần kiểm tra",
+     "noi_dung": "Chưa đối chiếu đầy đủ quy định tương ứng.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Điều 47",
+     "noi_dung": "Quản lý từ khi nhận thông báo khởi công đến khi nghiệm thu, bàn giao. UBND cấp tỉnh và cấp xã chịu trách nhiệm theo phân cấp.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Trung bình",
+    "y_nghia": "Cấp xã là đầu mối kiểm tra tại công trường.",
+    "viec_can_lam": "Gửi thông báo khởi công đúng cơ quan và lưu bằng chứng.",
+    "xac_nhan": null
+   }
+  ],
+  "chuyen_tiep": [
+   {
+    "tinh_huong": "Dự án đã phê duyệt trước 01/7/2026",
+    "ap_dung": "Không phải phê duyệt lại; các bước sau theo Luật 135/2025/QH15",
+    "dieu": "Điều 95",
+    "nguon": "phan_tich"
+   },
+   {
+    "tinh_huong": "Công trình đã có giấy phép theo luật cũ, nay thuộc diện miễn",
+    "ap_dung": "Khi điều chỉnh thiết kế không phải điều chỉnh giấy phép",
+    "dieu": "Điều 95",
+    "nguon": "phan_tich"
+   },
+   {
+    "tinh_huong": "Công trình đã thẩm định thiết kế theo luật cũ và đủ điều kiện cấp phép",
+    "ap_dung": "Được miễn giấy phép theo luật mới",
+    "dieu": "Điều 95",
+    "nguon": "phan_tich"
+   },
+   {
+    "tinh_huong": "Công trình được miễn giấy phép theo luật cũ và đủ điều kiện khởi công trước 01/01/2026",
+    "ap_dung": "Tiếp tục được miễn",
+    "dieu": "Điều 95",
+    "nguon": "phan_tich"
+   }
+  ]
+ },
+ {
+  "id": "quy-hoach",
+  "ten": "Luật Quy hoạch",
+  "cu": "Luật Quy hoạch 21/2017/QH14",
+  "moi": "Luật Quy hoạch 112/2025/QH15",
+  "hieu_luc": "2026-03-01",
+  "nguon": [
+   {
+    "ten": "Bản hợp nhất chính thức 197/2026/VBHN-LQ-VPQH",
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/197-vbhn-vpqh.signed.pdf"
+   },
+   {
+    "ten": "Luật 112/2025/QH15: toàn văn",
+    "url": "https://dautu.gxd.vn/van-ban/luat/luat-quy-hoach-112-2025.html"
+   },
+   {
+    "ten": "Tổng hợp điểm mới",
+    "url": "https://thuviennhadat.vn/phap-luat/tong-hop-diem-moi-luat-quy-hoach-2025-luat-so-112-2025-qh15-728799.html"
+   }
+  ],
+  "luu_y": "Luật đã có hiệu lực và được Luật Đất đai 47/2026/QH16 sửa từ 01/7/2027. Quy hoạch chung, phân khu, chi tiết 1/500 theo Luật Quy hoạch đô thị và nông thôn 47/2024/QH15, chưa so sánh tại đây.",
+  "so_sanh": [
+   {
+    "chu_de": "Đánh giá dự án phù hợp quy hoạch",
+    "cu": {
+     "dieu": "Cần kiểm tra",
+     "noi_dung": "Chưa đối chiếu được quy định tương ứng.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Điều 48",
+     "noi_dung": "Khi chấp thuận chủ trương đầu tư, dự án được đánh giá theo một quy hoạch trong hệ thống. Sửa chữa, nâng cấp, xây thay thế mà giữ nguyên mục tiêu, địa điểm, quy mô thì không phải đánh giá.",
+     "nguon": "toan_van"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Cao",
+    "y_nghia": "Giảm rủi ro dự án bị ách tắc vì phải phù hợp đồng thời nhiều quy hoạch.",
+    "viec_can_lam": "Xác định rõ quy hoạch dùng làm căn cứ trong hồ sơ đề nghị chấp thuận chủ trương đầu tư.",
+    "xac_nhan": null,
+    "hieu_luc": "2025-12-10"
+   },
+   {
+    "chu_de": "Thẩm quyền phê duyệt quy hoạch tỉnh",
+    "cu": {
+     "dieu": "Điều 34",
+     "noi_dung": "Thủ tướng Chính phủ phê duyệt.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Khoản 5 Điều 36",
+     "noi_dung": "Chủ tịch UBND cấp tỉnh phê duyệt. Thủ tướng phê duyệt quy hoạch vùng.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Cao",
+    "y_nghia": "Việc cập nhật dự án vào quy hoạch tỉnh được giải quyết tại địa phương, nhanh hơn trước.",
+    "viec_can_lam": "Làm việc với Sở chủ trì để đưa khu đất, dự án vào kỳ điều chỉnh quy hoạch tỉnh.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Điều chỉnh quy hoạch theo thủ tục rút gọn",
+    "cu": {
+     "dieu": "Điều 54a (bổ sung năm 2024)",
+     "noi_dung": "Chưa đối chiếu đầy đủ quy định tương ứng.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Điều 54",
+     "noi_dung": "Có năm nhóm căn cứ, gồm: mâu thuẫn giữa các quy hoạch, cho phù hợp với quyết định đầu tư, và điều chỉnh chỉ tiêu kỹ thuật không đổi mục tiêu.",
+     "nguon": "toan_van"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Cao",
+    "y_nghia": "Có đường xử lý khi quy hoạch mâu thuẫn với dự án.",
+    "viec_can_lam": "Xác định căn cứ thuộc nhóm nào trước khi kiến nghị điều chỉnh.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Xử lý mâu thuẫn giữa các quy hoạch",
+    "cu": {
+     "dieu": "Cần kiểm tra",
+     "noi_dung": "Chưa đối chiếu được quy định tương ứng.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Điều 6",
+     "noi_dung": "Quy định quy hoạch nào phải điều chỉnh khi mâu thuẫn. Quy hoạch tỉnh phải điều chỉnh theo quy hoạch cấp quốc gia, quy hoạch vùng. Trường hợp liên bộ hoặc không thống nhất do Thủ tướng quyết định.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Cao",
+    "y_nghia": "Có căn cứ xác định quy hoạch được thực hiện khi khu đất vướng nhiều quy hoạch.",
+    "viec_can_lam": "Lập bảng đối chiếu khu đất với từng quy hoạch trong thẩm định pháp lý.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Lập và phê duyệt đồng thời các quy hoạch",
+    "cu": {
+     "dieu": "Cần kiểm tra số điều",
+     "noi_dung": "Lập theo thứ tự từ cấp quốc gia, vùng đến tỉnh.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Điều 18, Điều 37",
+     "noi_dung": "Các quy hoạch được lập đồng thời. Quy hoạch tỉnh phê duyệt sau quy hoạch vùng; quy hoạch chi tiết ngành sau quy hoạch mà nó cụ thể hóa.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Trung bình",
+    "y_nghia": "Giảm thời gian chờ quy hoạch cấp trên.",
+    "viec_can_lam": "Theo dõi tiến độ quy hoạch vùng nếu quy hoạch tỉnh đang chờ phê duyệt.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Hệ thống quy hoạch và số quy hoạch ngành",
+    "cu": {
+     "dieu": "Điều 5; Phụ lục I, II",
+     "noi_dung": "78 quy hoạch ngành.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Điều 5; Phụ lục",
+     "noi_dung": "49 quy hoạch, gồm 34 quy hoạch ngành và 15 quy hoạch chi tiết ngành. Quy hoạch đô thị và nông thôn được ghi rõ trong hệ thống.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Trung bình",
+    "y_nghia": "Ít tầng quy hoạch phải đối chiếu hơn.",
+    "viec_can_lam": "Cập nhật danh mục quy hoạch cần kiểm tra trong thẩm định pháp lý.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Bỏ quy hoạch sử dụng đất cấp tỉnh",
+    "cu": {
+     "dieu": "Điều 6, Điều 36",
+     "noi_dung": "Luật 112/2025/QH15 khi ban hành còn nhắc đến quy hoạch sử dụng đất cấp tỉnh.",
+     "nguon": "chinh_thuc",
+     "ten": "Trước khi sửa"
+    },
+    "moi": {
+     "dieu": "Điều 106 Luật Đất đai 47/2026/QH16",
+     "noi_dung": "Luật Đất đai 47/2026/QH16 bãi bỏ điểm i khoản 3 Điều 5 và bỏ cụm từ về quy hoạch sử dụng đất cấp tỉnh.",
+     "nguon": "chinh_thuc",
+     "ten": "Sau khi sửa"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Cao",
+    "y_nghia": "Thống nhất với Luật Đất đai mới: chỉ tiêu sử dụng đất nằm trong quy hoạch tỉnh.",
+    "viec_can_lam": "Kiểm tra khu đất trong hồ sơ điều chỉnh quy hoạch tỉnh trước 01/7/2027.",
+    "xac_nhan": null,
+    "hieu_luc": "2027-07-01"
+   }
+  ],
+  "chuyen_tiep": [
+   {
+    "tinh_huong": "Quy hoạch cấp quốc gia, vùng, tỉnh thời kỳ 2021-2030 đã phê duyệt",
+    "ap_dung": "Tiếp tục thực hiện đến hết thời kỳ quy hoạch",
+    "dieu": "Điều 58",
+    "nguon": "phan_tich"
+   },
+   {
+    "tinh_huong": "Quy hoạch, điều chỉnh quy hoạch đang làm dở trước 10/12/2025",
+    "ap_dung": "Tiếp tục theo quy định chuyển tiếp",
+    "dieu": "Điều 56, Điều 58",
+    "nguon": "phan_tich"
+   },
+   {
+    "tinh_huong": "Đánh giá dự án phù hợp quy hoạch",
+    "ap_dung": "Áp dụng Điều 48 từ ngày luật được thông qua, 10/12/2025",
+    "dieu": "Khoản 2 Điều 57",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Nội dung về quy hoạch sử dụng đất cấp tỉnh",
+    "ap_dung": "Bỏ từ 01/7/2027",
+    "dieu": "Điều 106, Điều 109 Luật Đất đai 47/2026/QH16",
+    "nguon": "chinh_thuc"
+   }
+  ]
+ },
+ {
+  "id": "quy-chuan",
+  "ten": "Quy chuẩn xây dựng",
+  "cu": "Quy chuẩn cũ",
+  "moi": "Quy chuẩn mới",
+  "hieu_luc": "2027-01-01",
+  "tieu_de": "Các quy chuẩn kỹ thuật quốc gia (QCVN) của Bộ Xây dựng mới thay đổi, mỗi quy chuẩn có ngày hiệu lực riêng.",
+  "nguon": [
+   {
+    "ten": "QCVN 01:2026/BXD, bản chính thức",
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/46-bxd-kem.pdf"
+   },
+   {
+    "ten": "QCVN 01:2021/BXD",
+    "url": "https://luatvietnam.vn/xay-dung/quy-chuan-ky-thuat-quoc-gia-qcvn-01-2021-bxd-quy-hoach-xay-dung-202714-d3.html"
+   },
+   {
+    "ten": "Thông tư 31/2026/TT-BXD (nhà chung cư)",
+    "url": "https://luatvietnam.vn/dat-dai/thong-tu-31-2026-tt-bxd-sua-doi-quy-chuan-ky-thuat-quoc-gia-ve-nha-chung-cu-437972-d1.html"
+   },
+   {
+    "ten": "Bài về QCVN 04-3:2026/BXD (năng lượng)",
+    "url": "https://tapchixaydung.vn/bai-1thiet-lap-yeu-cau-ky-thuat-chung-ve-su-dung-nang-luong-hieu-qua-trong-cong-trinh-20201224000040263.html"
+   },
+   {
+    "ten": "QCVN 06:2022/BXD hợp nhất, bản chính thức",
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/92-vbhn-bxd.signed.pdf"
+   }
+  ],
+  "luu_y": "Trang chỉ nêu các chỉ tiêu ảnh hưởng nhiều đến dự án thương mại, dịch vụ và khu đô thị. Khi thiết kế phải tra bảng đầy đủ trong quy chuẩn. Chưa rà soát các quy chuẩn khác như gara ô tô, người khuyết tật, hạ tầng kỹ thuật.",
+  "so_sanh": [
+   {
+    "chu_de": "Hệ số sử dụng đất của công trình cao tầng",
+    "cu": {
+     "dieu": "Mục 2.6.3",
+     "noi_dung": "Không quá 13 lần với công trình cao trên 46 m, trừ công trình có yêu cầu đặc biệt về cảnh quan, điểm nhấn đô thị đã xác định trong quy hoạch.",
+     "nguon": "toan_van",
+     "ten": "QCVN 01:2021/BXD"
+    },
+    "moi": {
+     "dieu": "Mục 2.5.3.5",
+     "noi_dung": "Không quá 13 lần với công trình từ 46 m. Được vượt nhưng tối đa 18 lần nếu đáp ứng đồng thời các điều kiện, trong đó có: khu vực quy hoạch khuyến khích cao tầng, lô đất từ 3,5 ha, mật độ xây dựng thuần không quá 35%, đủ chỗ đỗ xe và không gian xanh trong lô.",
+     "nguon": "chinh_thuc",
+     "ten": "QCVN 01:2026/BXD"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Cao",
+    "y_nghia": "Ngoại lệ trước đây mang tính định tính, nay có trần 18 lần và ngưỡng diện tích 3,5 ha. Lô nhỏ hơn 3,5 ha không còn cơ sở vượt 13 lần.",
+    "viec_can_lam": "Kiểm tra hệ số sử dụng đất trong phương án quy hoạch chưa được phê duyệt.",
+    "xac_nhan": null,
+    "hieu_luc": "2027-01-01"
+   },
+   {
+    "chu_de": "Mật độ xây dựng lô đất thương mại, dịch vụ",
+    "cu": {
+     "dieu": "Bảng 2.10",
+     "noi_dung": "Quy định theo chiều cao và diện tích lô tại Bảng 2.10. Chưa đối chiếu từng ô với bảng mới.",
+     "nguon": "chua",
+     "ten": "QCVN 01:2021/BXD"
+    },
+    "moi": {
+     "dieu": "Bảng 10, mục 2.5.3.4",
+     "noi_dung": "Công trình cao đến 16 m: tối đa 80% với lô đến 3.000 m2, 70% với lô 10.000 m2, 68% với lô 18.000 m2, 65% với lô từ 35.000 m2. Công trình trên 46 m: lần lượt 80%, 45%, 43%, 40%. Được nội suy giữa các mức.",
+     "nguon": "chinh_thuc",
+     "ten": "QCVN 01:2026/BXD"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Cao",
+    "y_nghia": "Cơ sở thương mại thấp tầng trên lô lớn khoảng 3,5 ha trở lên có trần mật độ 65%.",
+    "viec_can_lam": "Tính lại diện tích xây dựng tối đa của từng khu đất dự kiến theo Bảng 10.",
+    "xac_nhan": null,
+    "hieu_luc": "2027-01-01"
+   },
+   {
+    "chu_de": "Cây xanh trong lô đất",
+    "cu": {
+     "dieu": "Mục 2.6",
+     "noi_dung": "Có bảng tỷ lệ cây xanh tối thiểu trong lô. Chưa đối chiếu từng nhóm công trình.",
+     "nguon": "chua",
+     "ten": "QCVN 01:2021/BXD"
+    },
+    "moi": {
+     "dieu": "Bảng 11, mục 2.5.5",
+     "noi_dung": "Lô đất phát triển mới: 20% với chung cư, chung cư hỗn hợp và công trình dịch vụ cao từ 16 m; 30% với dịch vụ công cộng; 20% với công nghiệp, kho tàng.",
+     "nguon": "chinh_thuc",
+     "ten": "QCVN 01:2026/BXD"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Trung bình",
+    "y_nghia": "Công trình dịch vụ cao từ 16 m phải dành 20% lô đất trồng cây xanh, ảnh hưởng bố trí bãi xe mặt đất. Kho tàng cũng phải đạt 20%.",
+    "viec_can_lam": "Kiểm tra tổng mặt bằng của trung tâm thương mại và kho phân phối.",
+    "xac_nhan": null,
+    "hieu_luc": "2027-01-01"
+   },
+   {
+    "chu_de": "Chỗ đỗ xe ô tô",
+    "cu": {
+     "dieu": "Bảng chỉ tiêu đỗ xe",
+     "noi_dung": "Trung tâm thương mại, văn phòng cao cấp, trung tâm hội nghị: 1 chỗ cho mỗi 100 m2 sàn sử dụng.",
+     "nguon": "toan_van",
+     "ten": "QCVN 01:2021/BXD"
+    },
+    "moi": {
+     "dieu": "Bảng 19, mục 2.8.4.13",
+     "noi_dung": "Giữ 1 chỗ cho mỗi 100 m2 sàn sử dụng. Công trình dịch vụ, văn phòng cấp thấp hơn phải đạt tối thiểu 50% mức này. Nếu không bố trí được trong lô thì được bố trí trong phạm vi 400 m. Nhà ở riêng lẻ mới: 1,2 chỗ mỗi căn; có kết hợp cửa hàng: 1,5 chỗ.",
+     "nguon": "chinh_thuc",
+     "ten": "QCVN 01:2026/BXD"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Cao",
+    "y_nghia": "Chỉ tiêu cho trung tâm thương mại không đổi. Siêu thị không được nêu tên riêng trong bảng, cần xác định thuộc nhóm nào.",
+    "viec_can_lam": "Hỏi cơ quan thẩm định cách xếp nhóm đối với siêu thị, trung tâm bán buôn trước khi chốt thiết kế.",
+    "xac_nhan": null,
+    "hieu_luc": "2027-01-01"
+   },
+   {
+    "chu_de": "Trạm sạc xe điện tại bãi đỗ xe",
+    "cu": {
+     "dieu": "Cần kiểm tra",
+     "noi_dung": "Chưa đối chiếu được quy định tương ứng.",
+     "nguon": "chua",
+     "ten": "QCVN 01:2021/BXD"
+    },
+    "moi": {
+     "dieu": "Mục 2.8.4.10, 2.8.4.11",
+     "noi_dung": "Bãi đỗ xe độc lập phải có trụ hoặc trạm sạc và biện pháp an toàn cháy. Trạm sạc công cộng bố trí tại vị trí phù hợp trong đô thị.",
+     "nguon": "chinh_thuc",
+     "ten": "QCVN 01:2026/BXD"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Trung bình",
+    "y_nghia": "Phát sinh công suất điện và giải pháp PCCC cho khu vực sạc.",
+    "viec_can_lam": "Dự phòng công suất điện và vị trí trạm sạc ngay từ bước quy hoạch chi tiết.",
+    "xac_nhan": null,
+    "hieu_luc": "2027-01-01"
+   },
+   {
+    "chu_de": "Cây xanh công cộng ngoài đơn vị ở",
+    "cu": {
+     "dieu": "Bảng cây xanh công cộng",
+     "noi_dung": "Theo loại đô thị: đặc biệt 7 m2/người; loại I, II 6 m2; loại III, IV 5 m2; loại V 4 m2.",
+     "nguon": "toan_van",
+     "ten": "QCVN 01:2021/BXD"
+    },
+    "moi": {
+     "dieu": "Mục 2.4.3; mục 2.2.3.1",
+     "noi_dung": "Cấp khu vực tối thiểu 5 m2/người; đô thị miền núi, hải đảo tối thiểu 3,5 m2/người. Trong đơn vị ở giữ tối thiểu 2 m2/người.",
+     "nguon": "chinh_thuc",
+     "ten": "QCVN 01:2026/BXD"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Trung bình",
+    "y_nghia": "Mức tối thiểu tại đô thị đặc biệt và loại I, II giảm so với trước. Quy hoạch của địa phương có thể yêu cầu cao hơn.",
+    "viec_can_lam": "Đối chiếu với chỉ tiêu trong quy hoạch chung của địa phương, không chỉ dùng mức tối thiểu.",
+    "xac_nhan": null,
+    "hieu_luc": "2027-01-01"
+   },
+   {
+    "chu_de": "Công trình sử dụng năng lượng hiệu quả",
+    "cu": {
+     "dieu": "QCVN 09:2017/BXD",
+     "noi_dung": "Quy chuẩn trước đây về sử dụng năng lượng hiệu quả, không có mục riêng về kiểm soát năng lượng khi vận hành.",
+     "nguon": "phan_tich",
+     "ten": "QCVN 09:2017/BXD"
+    },
+    "moi": {
+     "dieu": "Mục 1.1.1, 2.1 đến 2.5",
+     "noi_dung": "Áp dụng khi xây mới hoặc cải tạo công trình từ 2.500 m2 sàn, gồm văn phòng, khách sạn, bệnh viện, trường học, trung tâm thương mại, chung cư. Mật độ công suất chiếu sáng trung tâm thương mại tối đa 16 W/m2. Phải lắp công tơ, lưu dữ liệu và xác định chỉ số hiệu quả năng lượng sau 12 tháng khai thác. Cải tạo chỉ áp dụng cho phần được cải tạo.",
+     "nguon": "phan_tich",
+     "ten": "QCVN 04-3:2026/BXD"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Cao",
+    "y_nghia": "Ảnh hưởng cả thiết kế lẫn chi phí vận hành của trung tâm thương mại, kể cả khi cải tạo cửa hàng hiện hữu.",
+    "viec_can_lam": "Đưa yêu cầu vào nhiệm vụ thiết kế và gói cơ điện của dự án khởi công, cải tạo sau 01/02/2027.",
+    "xac_nhan": null,
+    "hieu_luc": "2027-02-01"
+   },
+   {
+    "chu_de": "Khu để xe điện, sạc và đổi pin trong nhà chung cư",
+    "cu": {
+     "dieu": "QCVN 04:2021/BXD",
+     "noi_dung": "Chưa có yêu cầu riêng cho khu để xe điện, khu sạc, khu đổi pin.",
+     "nguon": "phan_tich",
+     "ten": "QCVN 04:2021/BXD"
+    },
+    "moi": {
+     "dieu": "Mục 2.10, 2.11",
+     "noi_dung": "Khu sạc phải là khoang cháy riêng, có chữa cháy tự động. Mỗi khu tại tầng hầm tối đa 25 trụ sạc ô tô hoặc 50 trụ sạc xe hai bánh; bộ sạc tại hầm không quá 22 kW. Phải có báo cháy tự động, camera giám sát 24/7, hút khói.",
+     "nguon": "toan_van",
+     "ten": "Sửa đổi 01:2026 QCVN 04:2021/BXD"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Cao",
+    "y_nghia": "Áp dụng cả với chung cư hiện hữu. Đã có hiệu lực.",
+    "viec_can_lam": "Với chung cư, tổ hợp hỗn hợp đang khai thác: hoàn thành rà soát trong 06 tháng kể từ 15/12/2026.",
+    "xac_nhan": null,
+    "hieu_luc": "2026-12-15"
+   },
+   {
+    "chu_de": "An toàn cháy cho nhà và công trình",
+    "cu": {
+     "dieu": "QCVN 06:2022/BXD",
+     "noi_dung": "Đang áp dụng QCVN 06:2022/BXD cùng Sửa đổi 1:2023, đã hợp nhất tại văn bản 92/2026/VBHN-TT-BXD. Bản hợp nhất không tạo quy định mới.",
+     "nguon": "chinh_thuc",
+     "ten": "Đang áp dụng"
+    },
+    "moi": {
+     "dieu": "Dự thảo, chưa có hiệu lực",
+     "noi_dung": "Bộ Xây dựng đang lấy ý kiến dự thảo QCVN 06 mới, chưa ban hành. Theo nguồn thứ cấp, dự thảo lần 3 ngày 20/9/2026.",
+     "nguon": "phan_tich",
+     "ten": "Dự thảo mới"
+    },
+    "thay_doi": "Dự thảo",
+    "muc": "Cao",
+    "y_nghia": "Dự án có thời gian thiết kế kéo dài có thể gặp thay đổi quy chuẩn giữa chừng.",
+    "viec_can_lam": "Tiếp tục áp dụng bản hiện hành. Theo dõi dự thảo và quy định chuyển tiếp khi ban hành.",
+    "xac_nhan": null,
+    "hieu_luc": ""
+   }
+  ],
+  "chuyen_tiep": [
+   {
+    "tinh_huong": "Quy hoạch đã phê duyệt trước 01/01/2027",
+    "ap_dung": "Tiếp tục thực hiện đến hết thời hạn quy hoạch; lần điều chỉnh sau đó phải theo QCVN 01:2026/BXD",
+    "dieu": "Mục 5.4 QCVN 01:2026/BXD",
+    "nguon": "chinh_thuc"
+   },
+   {
+    "tinh_huong": "Quy hoạch đã thẩm định trước 01/01/2027 nhưng chưa phê duyệt",
+    "ap_dung": "Được phê duyệt nếu phù hợp quy hoạch cấp trên; điều chỉnh sau đó theo quy chuẩn mới",
+    "dieu": "Mục 5.4 QCVN 01:2026/BXD",
+    "nguon": "chinh_thuc"
+   },
+   {
+    "tinh_huong": "Quy hoạch chưa thẩm định tính đến 01/01/2027",
+    "ap_dung": "Phải chỉnh sửa theo QCVN 01:2026/BXD trước khi phê duyệt",
+    "dieu": "Mục 5.4 QCVN 01:2026/BXD",
+    "nguon": "chinh_thuc"
+   },
+   {
+    "tinh_huong": "Chung cư hiện hữu có khu để xe điện, khu sạc",
+    "ap_dung": "Rà soát trong 06 tháng kể từ 15/12/2026; không đạt thì sửa chữa, cải tạo",
+    "dieu": "Khoản 2 Điều 2 Thông tư 31/2026/TT-BXD",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Chung cư đã được thẩm duyệt PCCC trước 15/12/2026",
+    "ap_dung": "Tiếp tục theo thiết kế đã duyệt; nếu chưa có các khu này thì phải rà soát",
+    "dieu": "Mục 3.3 Sửa đổi 01:2026 QCVN 04:2021/BXD",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Dự án đã thẩm định trước 01/02/2027 thuộc diện quy chuẩn năng lượng",
+    "ap_dung": "Chưa tìm được quy định chuyển tiếp, cần đọc Thông tư 61/2026/TT-BXD",
+    "dieu": "Thông tư 61/2026/TT-BXD",
+    "nguon": "chua"
+   }
+  ]
  }
 ]

@@ -179,7 +179,8 @@
     "ngay_het_hieu_luc": null,
     "nguon": "https://www.moc.gov.vn/Images/editor/files/Phobienphapluat/2026/Tai%20lieu%20gioi%20thieu%20noi%20dung%20co%20ban%20cua%20Luat%20XD.pdf",
     "ghi_chu": "Thay thế Luật Xây dựng 2014.",
-    "moc_khac": []
+    "moc_khac": [],
+    "so_sanh": "xay-dung"
   },
   {
     "so_hieu": "112/2025/QH15",
@@ -193,8 +194,9 @@
     "ngay_hieu_luc": "2026-03-01",
     "ngay_het_hieu_luc": null,
     "nguon": "https://thuvienphapluat.vn/phap-luat-nha-dat/tong-hop-danh-sach-cac-luat-moi-co-hieu-luc-tu-ngay-01032026-chi-tiet-nhat-15199.html",
-    "ghi_chu": "Đã có văn bản hợp nhất 197/2026/VBHN-LQ-VPQH ngày 22/12/2026.",
-    "moc_khac": []
+    "ghi_chu": "Được Luật Đất đai 47/2026/QH16 sửa từ 01/7/2027. Bản hợp nhất: 197/2026/VBHN-LQ-VPQH.",
+    "moc_khac": [],
+    "so_sanh": "quy-hoach"
   },
   {
     "so_hieu": "47/2024/QH15",
@@ -241,5 +243,73 @@
     "ghi_chu": "Được sửa đổi bởi Luật Đất đai 31/2024/QH15 và Luật 33/2026/QH16.",
     "moc_khac": [],
     "so_sanh": "thue-dat-pnn"
+  },
+  {
+    "so_hieu": "46/2026/TT-BXD",
+    "ten": "QCVN 01:2026/BXD Quy chuẩn kỹ thuật quốc gia về Quy hoạch đô thị và nông thôn",
+    "loai": "Thông tư",
+    "co_quan": "Bộ Xây dựng",
+    "linh_vuc": [
+      "Quy chuẩn",
+      "Quy hoạch"
+    ],
+    "ngay_ban_hanh": "2026-06-30",
+    "ngay_hieu_luc": "2027-01-01",
+    "ngay_het_hieu_luc": null,
+    "nguon": "https://moc.gov.vn/vn/tin-tuc/1196/95350/thong-tu-ban-hanh-quy-chuan-ky-thuat-quoc-gia-ve-quy-hoach-do-thi-va-nong-thon.aspx",
+    "ghi_chu": "Thay thế QCVN 01:2021/BXD.",
+    "moc_khac": [],
+    "so_sanh": "quy-chuan"
+  },
+  {
+    "so_hieu": "61/2026/TT-BXD",
+    "ten": "QCVN 04-3:2026/BXD Công trình xây dựng sử dụng năng lượng hiệu quả",
+    "loai": "Thông tư",
+    "co_quan": "Bộ Xây dựng",
+    "linh_vuc": [
+      "Quy chuẩn",
+      "Xây dựng"
+    ],
+    "ngay_ban_hanh": "2026-07-30",
+    "ngay_hieu_luc": "2027-02-01",
+    "ngay_het_hieu_luc": null,
+    "nguon": "https://vneec.gov.vn/tin-tuc/chinh-sach/t53792/quy-chuan-ky-thuat-quoc-gia-ve-cong-trinh-xay-dung-su-dung-nang-luong-hieu-qua",
+    "ghi_chu": "Thay thế QCVN 09:2017/BXD.",
+    "moc_khac": [],
+    "so_sanh": "quy-chuan"
+  },
+  {
+    "so_hieu": "31/2026/TT-BXD",
+    "ten": "Sửa đổi 01:2026 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư",
+    "loai": "Thông tư",
+    "co_quan": "Bộ Xây dựng",
+    "linh_vuc": [
+      "Quy chuẩn",
+      "Nhà ở - BĐS"
+    ],
+    "ngay_ban_hanh": "2026-06-15",
+    "ngay_hieu_luc": "2026-12-15",
+    "ngay_het_hieu_luc": null,
+    "nguon": "https://moc.gov.vn/vn/tin-tuc/1196/94829/ban-hanh-sua-doi-01-2026-qcvn-04-2021bxd-quy-chuan-ky-thuat-quoc-gia-ve-nha-chung-cu.aspx",
+    "ghi_chu": "Khu để xe điện, khu sạc, khu đổi pin.",
+    "moc_khac": [],
+    "so_sanh": "quy-chuan"
+  },
+  {
+    "so_hieu": "06/2022/TT-BXD",
+    "ten": "QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
+    "loai": "Thông tư",
+    "co_quan": "Bộ Xây dựng",
+    "linh_vuc": [
+      "Quy chuẩn",
+      "PCCC - Môi trường"
+    ],
+    "ngay_ban_hanh": "2022-11-30",
+    "ngay_hieu_luc": "2023-01-16",
+    "ngay_het_hieu_luc": null,
+    "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/92-vbhn-bxd.signed.pdf",
+    "ghi_chu": "Đã sửa bởi Thông tư 09/2023/TT-BXD. Bản hợp nhất: 92/2026/VBHN-TT-BXD.",
+    "moc_khac": [],
+    "so_sanh": "quy-chuan"
   }
 ]
