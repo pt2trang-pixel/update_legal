@@ -55,6 +55,8 @@ class KiemTra(unittest.TestCase):
             date.fromisoformat(luat["hieu_luc"])
             for x in luat["so_sanh"]:
                 with self.subTest(x["chu_de"]):
+                    if x.get("hieu_luc"):
+                        date.fromisoformat(x["hieu_luc"])
                     self.assertIn(x["muc"], {"Cao", "Trung bình", "Thấp"})
                     for ben in ("cu", "moi"):
                         self.assertTrue(x[ben]["dieu"] and x[ben]["noi_dung"])

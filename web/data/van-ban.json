@@ -57,6 +57,31 @@
     "so_sanh": "kinh-doanh-bds"
   },
   {
+    "so_hieu": "33/2026/QH16",
+    "ten": "Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập doanh nghiệp, Luật Thuế sử dụng đất phi nông nghiệp, Luật Thuế thu nhập cá nhân",
+    "loai": "Luật",
+    "co_quan": "Quốc hội",
+    "linh_vuc": [
+      "Thuế đất"
+    ],
+    "ngay_ban_hanh": "2026-11-20",
+    "ngay_hieu_luc": "2027-01-01",
+    "ngay_het_hieu_luc": null,
+    "nguon": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-sua-doi-Luat-Thue-thu-nhap-doanh-nghiep-Luat-Thue-su-dung-dat-phi-nong-nghiep-so-33-2026-QH16-737155.aspx",
+    "ghi_chu": "Bản hợp nhất Luật Thuế sử dụng đất phi nông nghiệp: 190/2026/VBHN-LQ-VPQH.",
+    "moc_khac": [
+      {
+        "ngay": "2027-07-01",
+        "noi_dung": "Thuế sử dụng đất phi nông nghiệp: đất bỏ hoang, đất dự án chậm tiến độ chịu thuế suất 0,2%"
+      },
+      {
+        "ngay": "2028-01-01",
+        "noi_dung": "Thuế sử dụng đất phi nông nghiệp: giá đất tính thuế ổn định theo chu kỳ 03 năm"
+      }
+    ],
+    "so_sanh": "thue-dat-pnn"
+  },
+  {
     "so_hieu": "49/2026/NĐ-CP",
     "ten": "Hướng dẫn Nghị quyết 254/2025/QH15 về tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai",
     "loai": "Nghị định",
@@ -200,5 +225,21 @@
     "nguon": "https://thuvienphapluat.vn/banan/tin-tuc/luat-dat-dai-2026-so-472026qh16-co-hieu-luc-tu-ngay-0172027-file-pdf-day-du-moi-nhat-55156.html",
     "ghi_chu": "Tiếp tục áp dụng đến khi Luật 47/2026/QH16 có hiệu lực; xem quy định chuyển tiếp.",
     "moc_khac": []
+  },
+  {
+    "so_hieu": "48/2010/QH12",
+    "ten": "Luật Thuế sử dụng đất phi nông nghiệp",
+    "loai": "Luật",
+    "co_quan": "Quốc hội",
+    "linh_vuc": [
+      "Thuế đất"
+    ],
+    "ngay_ban_hanh": "2010-06-17",
+    "ngay_hieu_luc": "2012-01-01",
+    "ngay_het_hieu_luc": null,
+    "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/190-vbhn-vpqh.signed.pdf",
+    "ghi_chu": "Được sửa đổi bởi Luật Đất đai 31/2024/QH15 và Luật 33/2026/QH16.",
+    "moc_khac": [],
+    "so_sanh": "thue-dat-pnn"
   }
 ]

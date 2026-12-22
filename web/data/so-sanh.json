@@ -29,13 +29,13 @@
      "nguon": "toan_van"
     },
     "moi": {
-     "dieu": "Khoản 6 Điều 72; khoản 7 Điều 36",
+     "dieu": "Khoản 9 Điều 3; khoản 6 Điều 72; khoản 7 Điều 36",
      "noi_dung": "Đến hạn hoàn thành theo chủ trương đầu tư hoặc IRC mà chưa xong thì phải nộp tiền sử dụng đất, tiền thuê đất tăng thêm cho phần diện tích chậm, đến khi hoàn thành hoặc chấm dứt dự án. Trừ bất khả kháng, trở ngại khách quan. Căn cứ thu hồi đất do bỏ hoang tại khoản 7 Điều 36 chỉ nêu đất nông nghiệp và loại trừ đất dự án đầu tư.",
      "nguon": "chinh_thuc"
     },
     "thay_doi": "Cơ chế mới",
     "muc": "Cao",
-    "y_nghia": "Rủi ro chuyển từ bị thu hồi đất sang chi phí tài chính kéo dài, không ấn định thời gian tối đa. Mốc tính là tiến độ ghi trong chủ trương đầu tư hoặc IRC. Cần kiểm tra thêm rủi ro bị chấm dứt dự án theo Luật Đầu tư.",
+    "y_nghia": "Rủi ro chuyển từ bị thu hồi đất sang chi phí tài chính kéo dài, không ấn định thời gian tối đa. Mốc tính là tiến độ ghi trong chủ trương đầu tư hoặc IRC. Cần kiểm tra thêm rủi ro bị chấm dứt dự án theo Luật Đầu tư. Đất dự án chậm tiến độ còn nằm trong định nghĩa đất bỏ hoang, nên có thể chịu thêm thuế suất 0,2% (xem thẻ Thuế sử dụng đất phi nông nghiệp).",
     "viec_can_lam": "Rà soát tiến độ trên chủ trương đầu tư và IRC của từng dự án; làm thủ tục điều chỉnh tiến độ trước 01/7/2027 nếu có nguy cơ chậm. Theo dõi nghị định quy định mức thu.",
     "xac_nhan": null
    },
@@ -748,6 +748,215 @@
     "ap_dung": "UBND cấp tỉnh quyết định tiếp tục theo luật cũ hoặc chọn theo luật mới",
     "dieu": "Khoản 12 Điều 129",
     "nguon": "toan_van"
+   }
+  ]
+ },
+ {
+  "id": "thue-dat-pnn",
+  "ten": "Thuế sử dụng đất phi nông nghiệp",
+  "cu": "Luật Thuế SDĐ phi nông nghiệp 48/2010/QH12",
+  "moi": "Luật 33/2026/QH16 (sửa đổi)",
+  "quan_he": "sửa đổi, bổ sung",
+  "hieu_luc": "2027-01-01",
+  "nguon": [
+   {
+    "ten": "Bản hợp nhất chính thức 190/2026/VBHN-LQ-VPQH",
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/190-vbhn-vpqh.signed.pdf"
+   },
+   {
+    "ten": "Luật 33/2026/QH16: toàn văn",
+    "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-sua-doi-Luat-Thue-thu-nhap-doanh-nghiep-Luat-Thue-su-dung-dat-phi-nong-nghiep-so-33-2026-QH16-737155.aspx"
+   },
+   {
+    "ten": "Bản hợp nhất trước khi sửa, 05/VBHN-VPQH năm 2024",
+    "url": "https://caselaw.vn/van-ban-phap-luat/462017-van-ban-hop-nhat-so-05-vbhn-vpqh-ngay-16-09-2024-cua-bo-truong-van-phong-quoc-hoi-hop-nhat-luat-thue-su-dung-dat-phi-nong-nghiep"
+   }
+  ],
+  "luu_y": "Đây là luật sửa đổi, không thay thế Luật 48/2010/QH12. Có ba mốc hiệu lực: 01/01/2027 (mốc chung), 01/7/2027 (diện tích tính thuế, thuế suất đất bỏ hoang) và 01/01/2028 (giá đất tính thuế). Số điều ở cột luật mới là số điều của Luật 48/2010/QH12 sau khi được sửa.",
+  "so_sanh": [
+   {
+    "chu_de": "Thuế suất đối với đất bỏ hoang, dự án chậm tiến độ",
+    "hieu_luc": "2027-07-01",
+    "cu": {
+     "dieu": "Khoản 6 Điều 7",
+     "noi_dung": "Đất chưa sử dụng theo đúng quy định chịu thuế suất 0,15%, chung nhóm với đất sử dụng sai mục đích.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 8 Điều 7",
+     "noi_dung": "Đất bỏ hoang chịu thuế suất 0,2%, không áp dụng hạn mức. Việc xác định đất bỏ hoang theo pháp luật đất đai. Khoản 9 Điều 3 Luật Đất đai 47/2026/QH16 tính cả đất được giao, cho thuê làm dự án mà chậm hoàn thành so với tiến độ.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Cao",
+    "y_nghia": "Dự án chậm tiến độ có thể chịu đồng thời thuế suất 0,2% và khoản tiền sử dụng đất, tiền thuê đất tăng thêm theo khoản 6 Điều 72 Luật Đất đai mới. Mức 0,2% gấp khoảng 6,7 lần mức 0,03% của đất kinh doanh. Ví dụ minh họa: 10.000 m2, giá đất 20 triệu đồng/m2, thuế tăng từ 60 triệu lên 400 triệu đồng mỗi năm.",
+    "viec_can_lam": "Rà soát các khu đất chưa đưa vào sử dụng hoặc chậm so với chủ trương đầu tư, IRC. Điều chỉnh tiến độ hoặc phân kỳ trước 01/7/2027. Theo dõi hướng dẫn về cách xác định đất bỏ hoang và cách tính khi áp dụng cả hai khoản.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Đất dự án đầu tư phân kỳ",
+    "hieu_luc": "2027-07-01",
+    "cu": {
+     "dieu": "Khoản 6 Điều 7",
+     "noi_dung": "Đất dự án phân kỳ theo đăng ký, đã được phê duyệt, không coi là đất chưa sử dụng và chịu thuế suất 0,03%.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 8 Điều 7",
+     "noi_dung": "Giữ thuế suất 0,03% cho đất dự án đầu tư phân kỳ đã được cơ quan có thẩm quyền phê duyệt.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Cao",
+    "y_nghia": "Văn bản phê duyệt phân kỳ là căn cứ để không bị áp mức 0,2%.",
+    "viec_can_lam": "Bảo đảm chủ trương đầu tư hoặc IRC ghi rõ phân kỳ và mốc từng giai đoạn; lưu hồ sơ để giải trình với cơ quan thuế.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Diện tích đất tính thuế",
+    "hieu_luc": "2027-07-01",
+    "cu": {
+     "dieu": "Điểm a khoản 2 Điều 6",
+     "noi_dung": "Diện tích đất thực tế sử dụng. Đất khu công nghiệp không tính phần hạ tầng dùng chung.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Điểm a khoản 2 Điều 6",
+     "noi_dung": "Diện tích đất thực tế sử dụng hoặc bỏ hoang. Giữ quy định loại trừ hạ tầng dùng chung của khu công nghiệp.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Trung bình",
+    "y_nghia": "Phần đất chưa khai thác trong khu đất cũng thuộc diện tích tính thuế.",
+    "viec_can_lam": "Đối chiếu diện tích kê khai thuế với diện tích trên quyết định giao đất, hợp đồng thuê đất.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Chu kỳ ổn định giá đất tính thuế",
+    "hieu_luc": "2028-01-01",
+    "cu": {
+     "dieu": "Khoản 3 Điều 6",
+     "noi_dung": "Giá đất theo bảng giá đất, ổn định theo chu kỳ 05 năm.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 3 Điều 6",
+     "noi_dung": "Giá đất theo bảng giá đất, ổn định theo chu kỳ 03 năm. Năm 2027 vẫn dùng giá đất của chu kỳ liền trước.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Cao",
+    "y_nghia": "Tiền thuế theo sát bảng giá đất hơn. Mốc này trùng với thời điểm áp dụng bảng giá đất theo Luật Đất đai mới.",
+    "viec_can_lam": "Dự phòng tiền thuế tăng từ năm 2028 trong ngân sách vận hành và mô hình tài chính.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Đất sản xuất, kinh doanh phi nông nghiệp",
+    "hieu_luc": "2027-01-01",
+    "cu": {
+     "dieu": "Khoản 4 Điều 7",
+     "noi_dung": "Thuế suất 0,03%.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 4 Điều 7",
+     "noi_dung": "Không thay đổi: 0,03%.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Trung bình",
+    "y_nghia": "Cơ sở thương mại, dịch vụ đang hoạt động đúng mục đích không bị tăng thuế suất. Tiền thuế vẫn có thể tăng do giá đất từ năm 2028.",
+    "viec_can_lam": "Không cần làm thủ tục riêng do thay đổi thuế suất.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Đất sử dụng sai mục đích, đất lấn chiếm",
+    "hieu_luc": "2027-07-01",
+    "cu": {
+     "dieu": "Khoản 6, khoản 7 Điều 7",
+     "noi_dung": "Sai mục đích: 0,15%. Lấn, chiếm: 0,2%, không áp dụng hạn mức.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 6, khoản 7 Điều 7",
+     "noi_dung": "Giữ nguyên hai mức này. Nhóm 0,15% chỉ còn đất sử dụng không đúng mục đích.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Trung bình",
+    "y_nghia": "Nộp thuế không phải là căn cứ công nhận quyền sử dụng đất hợp pháp.",
+    "viec_can_lam": "Khi thẩm định M&A, kiểm tra mục đích sử dụng thực tế và lịch sử nộp thuế của khu đất.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Trường hợp miễn thuế",
+    "hieu_luc": "2027-01-01",
+    "cu": {
+     "dieu": "Điều 9",
+     "noi_dung": "Có 9 trường hợp miễn thuế.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 10, khoản 11 Điều 9",
+     "noi_dung": "Bổ sung hai trường hợp: đất dùng cho giáo dục, đào tạo của cơ sở giáo dục; đất ở trong hạn mức của hộ, cá nhân người dân tộc thiểu số ở vùng đồng bào dân tộc thiểu số và miền núi.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Thấp",
+    "y_nghia": "Có lợi cho dự án có hợp phần trường học.",
+    "viec_can_lam": "Tách diện tích đất giáo dục khi kê khai nếu dự án có hợp phần này.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Cơ quan thuế và địa bàn tính hạn mức",
+    "hieu_luc": "2027-01-01",
+    "cu": {
+     "dieu": "Khoản 2, khoản 3 Điều 8",
+     "noi_dung": "Nộp tại cơ quan thuế cấp huyện; chọn một đơn vị cấp huyện để tính hạn mức đất ở.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 2, khoản 3 Điều 8",
+     "noi_dung": "Nộp tại cơ quan thuế cơ sở; chọn một xã, phường, đặc khu để tính hạn mức đất ở.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Thấp",
+    "y_nghia": "Điều chỉnh theo mô hình chính quyền địa phương hai cấp.",
+    "viec_can_lam": "Xác định cơ quan thuế cơ sở quản lý từng khu đất.",
+    "xac_nhan": null
+   }
+  ],
+  "chuyen_tiep": [
+   {
+    "tinh_huong": "Kỳ tính thuế từ 01/01/2027 đến 30/6/2027",
+    "ap_dung": "Theo quy định sửa đổi về miễn thuế, cơ quan thuế. Thuế suất và diện tích tính thuế vẫn theo quy định cũ",
+    "dieu": "Khoản 1, khoản 3 Điều 4 Luật 33/2026/QH16",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Đất bỏ hoang, đất dự án chậm tiến độ từ 01/7/2027",
+    "ap_dung": "Thuế suất 0,2%",
+    "dieu": "Khoản 3 Điều 4 Luật 33/2026/QH16",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Giá đất tính thuế năm 2027",
+    "ap_dung": "Theo giá đất của chu kỳ ổn định liền trước",
+    "dieu": "Khoản 4 Điều 4 Luật 33/2026/QH16",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Giá đất tính thuế từ 01/01/2028",
+    "ap_dung": "Theo bảng giá đất, chu kỳ ổn định 03 năm",
+    "dieu": "Khoản 4 Điều 4 Luật 33/2026/QH16",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Đất đang thuộc diện miễn, giảm thuế theo Điều 9, Điều 10",
+    "ap_dung": "Các trường hợp cũ được giữ nguyên",
+    "dieu": "Điều 9, Điều 10 Luật 48/2010/QH12",
+    "nguon": "chinh_thuc"
    }
   ]
  }

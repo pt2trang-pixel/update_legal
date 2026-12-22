@@ -1,5 +1,6 @@
 {
   "linh_vuc": {
+    "Thuế đất": ["thuế sử dụng đất"],
     "Đất đai": ["đất đai", "sử dụng đất", "giá đất", "thu hồi đất", "tiền thuê đất", "giao đất", "cho thuê đất", "quỹ đất", "tái định cư", "giải phóng mặt bằng", "lấn biển", "đấu giá tài sản", "đấu giá quyền"],
     "Quy hoạch": ["quy hoạch", "phát triển đô thị", "phân loại đô thị"],
     "Xây dựng": ["luật xây dựng", "đầu tư xây dựng", "hoạt động xây dựng", "giấy phép xây dựng", "cấp phép xây dựng", "trật tự xây dựng", "công trình xây dựng", "chất lượng công trình", "vật liệu xây dựng", "hợp đồng xây dựng"],

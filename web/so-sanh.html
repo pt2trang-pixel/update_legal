@@ -86,7 +86,7 @@ table{border-collapse:collapse;width:100%;min-width:640px}th,td{text-align:left;
   </section>
   <section>
     <h2>Trường hợp nào áp dụng luật nào</h2>
-    <div class="bang" tabindex="0"><table><thead><tr><th scope="col">Tình huống</th><th scope="col">Quy định áp dụng</th><th scope="col">Căn cứ (luật mới)</th></tr></thead><tbody id="ct"></tbody></table></div>
+    <div class="bang" tabindex="0"><table><thead><tr><th scope="col">Tình huống</th><th scope="col">Quy định áp dụng</th><th scope="col">Căn cứ</th></tr></thead><tbody id="ct"></tbody></table></div>
   </section>
 </main>
 <footer class="khung">Trang tổng hợp để tra cứu, không thay thế văn bản gốc và không phải ý kiến pháp lý. Cần đối chiếu điều khoản gốc trước khi áp dụng cho từng dự án.</footer>
@@ -105,7 +105,7 @@ function ve(){
   $("dem").textContent=hien.length+" / "+L.so_sanh.length+" nội dung";
   $("ds").replaceChildren(...hien.map(x=>{
     const a=el("article","muc"),n=el("p","phu"),h=el("div","hai"),d=el("dl");
-    n.append(el("span","nhan "+(LOP[x.thay_doi]??"cho"),x.thay_doi)," Ảnh hưởng: "+x.muc.toLowerCase()+" · "+(x.xac_nhan?"Đã xác nhận: "+x.xac_nhan:"Chưa có người xác nhận"));
+    n.append(el("span","nhan "+(LOP[x.thay_doi]??"cho"),x.thay_doi),(x.hieu_luc?" Hiệu lực: "+vn(x.hieu_luc)+" ·":"")+" Ảnh hưởng: "+x.muc.toLowerCase()+" · "+(x.xac_nhan?"Đã xác nhận: "+x.xac_nhan:"Chưa có người xác nhận"));
     h.append(ben("",L.cu,x.cu),ben("moi",L.moi,x.moi));
     d.append(el("dt","","Ý nghĩa với dự án"),el("dd","",x.y_nghia),el("dt","","Việc cần làm"),el("dd","",x.viec_can_lam));
     a.append(el("h3","",x.chu_de),n,h,d);return a}));
@@ -117,15 +117,15 @@ function chon(id,luu){
   if(luu)history.replaceState(null,"","?luat="+L.id);
   const p=el("p","phu","Nguồn: ");
   L.nguon.forEach((g,i)=>{const a=el("a","",g.ten);if(/^https:\/\//.test(g.url))a.href=g.url;a.target="_blank";a.rel="noopener";p.append(i?" · ":"",a)});
-  $("dau").replaceChildren(el("p","ten",L.moi+" thay thế "+L.cu+", có hiệu lực từ "+vn(L.hieu_luc)+"."),el("p","phu",L.luu_y),p);
+  $("dau").replaceChildren(el("p","ten",L.moi+" "+(L.quan_he||"thay thế")+" "+L.cu+", có hiệu lực từ "+vn(L.hieu_luc)+"."),el("p","phu",L.luu_y),p);
   $("td").replaceChildren(new Option("Mọi loại thay đổi",""),...[...new Set(L.so_sanh.map(x=>x.thay_doi))].map(x=>new Option(x,x)));
   $("ct").replaceChildren(...L.chuyen_tiep.map(x=>{const r=el("tr"),c=el("td","",x.dieu);c.append(el("p","phu","Nguồn: "+NG[x.nguon]));r.append(el("td","",x.tinh_huong),el("td","",x.ap_dung),c);return r}));
   ve();
 }
 $("csv").onclick=()=>{
   const o=x=>{x=String(x??"");if(/^[=+\-@]/.test(x))x="'"+x;return '"'+x.replace(/"/g,'""')+'"'};
-  const h=["Chủ đề","Điều khoản luật cũ","Nội dung luật cũ","Nguồn luật cũ","Điều khoản luật mới","Nội dung luật mới","Nguồn luật mới","Loại thay đổi","Ảnh hưởng","Ý nghĩa","Việc cần làm","Xác nhận"];
-  const s="\ufeff"+[h,...hien.map(x=>[x.chu_de,x.cu.dieu,x.cu.noi_dung,NG[x.cu.nguon],x.moi.dieu,x.moi.noi_dung,NG[x.moi.nguon],x.thay_doi,x.muc,x.y_nghia,x.viec_can_lam,x.xac_nhan])].map(r=>r.map(o).join(",")).join("\r\n");
+  const h=["Chủ đề","Điều khoản luật cũ","Nội dung luật cũ","Nguồn luật cũ","Điều khoản luật mới","Nội dung luật mới","Nguồn luật mới","Ngày hiệu lực","Loại thay đổi","Ảnh hưởng","Ý nghĩa","Việc cần làm","Xác nhận"];
+  const s="\ufeff"+[h,...hien.map(x=>[x.chu_de,x.cu.dieu,x.cu.noi_dung,NG[x.cu.nguon],x.moi.dieu,x.moi.noi_dung,NG[x.moi.nguon],vn(x.hieu_luc||L.hieu_luc),x.thay_doi,x.muc,x.y_nghia,x.viec_can_lam,x.xac_nhan])].map(r=>r.map(o).join(",")).join("\r\n");
   const a=el("a");a.href=URL.createObjectURL(new Blob([s],{type:"text/csv"}));a.download="so-sanh-"+L.id+".csv";a.click();URL.revokeObjectURL(a.href)};
 for(const i of["q","td","mu"])$(i).addEventListener("input",ve);
 (async()=>{try{
