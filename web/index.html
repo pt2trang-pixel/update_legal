@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theo dõi pháp luật đất đai, quy hoạch, xây dựng</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--nen:#f3f6f5;--mat:#fff;--chu:#14231f;--mo:#566661;--ke:#d5dedb;--chinh:#0b5d4b;--nhat:#e0eeea;--sap:#9a4a00;--sapn:#fdeedd;--het:#8c2f39;--hetn:#f8e6e8}
+@media(prefers-color-scheme:dark){:root{--nen:#0f1715;--mat:#17211e;--chu:#e5edea;--mo:#9db0aa;--ke:#2c3a36;--chinh:#6fcbb3;--nhat:#1c3831;--sap:#f3b06b;--sapn:#3a2814;--het:#f09aa4;--hetn:#3d2024}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen);color:var(--chu);font:400 16px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
+.khung{max-width:1120px;margin:0 auto;padding:0 20px}
+a{color:var(--chinh)}
+:focus-visible{outline:3px solid var(--chinh);outline-offset:2px}
+header.khung{padding:36px 20px 28px}
+h1{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.2;margin:0 0 8px;font-weight:700;text-wrap:balance}
+h2{font-size:1.2rem;margin:0 0 12px}
+.mo{color:var(--mo);margin:0;font-size:.92rem}
+.loi{background:var(--hetn);color:var(--het);padding:12px 16px;border-radius:8px;margin:0 0 20px}
+section{margin:0 0 32px}
+.moc{list-style:none;margin:0;padding:0;background:var(--mat);border:1px solid var(--ke);border-radius:10px}
+.moc li{display:grid;grid-template-columns:110px 120px 1fr;gap:16px;padding:12px 18px;border-top:1px solid var(--ke);align-items:baseline}
+.moc li:first-child{border:0}
+.ngay{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.con{color:var(--sap);font-weight:600;font-size:.9rem}
+.loc{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:10px;margin-bottom:12px}
+input,select,button{font:inherit;font-size:.95rem;padding:9px 12px;border:1px solid var(--ke);border-radius:8px;background:var(--mat);color:var(--chu);min-width:0;width:100%}
+button{cursor:pointer;color:var(--chinh);font-weight:600;white-space:nowrap}
+.ds{list-style:none;margin:10px 0 0;padding:0;background:var(--mat);border:1px solid var(--ke);border-radius:10px}
+.ds>li{padding:16px 18px;border-top:1px solid var(--ke);display:grid;grid-template-columns:1fr 210px;gap:6px 24px}
+.ds>li:first-child{border:0}
+.ten{font-weight:600;margin:0;overflow-wrap:anywhere}
+.nhan{display:inline-block;font-size:.8rem;font-weight:600;padding:2px 9px;border-radius:5px;background:var(--nhat);color:var(--chinh)}
+.nhan.sap{background:var(--sapn);color:var(--sap)}.nhan.het{background:var(--hetn);color:var(--het)}.nhan.cho{background:transparent;color:var(--mo);border:1px dashed var(--mo)}
+.phu{font-size:.88rem;color:var(--mo);margin:4px 0 0}
+.ben{font-size:.88rem;font-variant-numeric:tabular-nums}
+.ben p{margin:4px 0 0}
+.trong{padding:28px 18px;text-align:center;color:var(--mo)}
+footer.khung{border-top:1px solid var(--ke);padding:20px 20px 40px;font-size:.88rem;color:var(--mo)}
+@media(max-width:760px){.loc{grid-template-columns:1fr 1fr}.loc input{grid-column:1/-1}.ds>li{grid-template-columns:1fr}.moc li{grid-template-columns:auto 1fr;gap:2px 14px}.moc li>:last-child{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header class="khung">
+  <h1>Theo dõi pháp luật đất đai, quy hoạch, xây dựng</h1>
+  <p class="mo" id="tt">Đang tải dữ liệu…</p>
+</header>
+<main class="khung">
+  <p class="loi" id="loi" role="alert" hidden></p>
+  <section>
+    <h2>Mốc hiệu lực sắp tới</h2>
+    <ul class="moc" id="moc"></ul>
+  </section>
+  <section>
+    <h2>Danh mục văn bản</h2>
+    <div class="loc">
+      <input id="q" type="search" placeholder="Tìm số hiệu, tên văn bản, ghi chú" aria-label="Tìm kiếm">
+      <select id="lv" aria-label="Lĩnh vực"><option value="">Mọi lĩnh vực</option></select>
+      <select id="st" aria-label="Hiệu lực"><option value="">Mọi tình trạng</option><option value="con">Đang có hiệu lực</option><option value="sap">Sắp có hiệu lực</option><option value="het">Hết hiệu lực</option><option value="cho">Chờ kiểm tra</option></select>
+      <select id="lo" aria-label="Loại văn bản"><option value="">Mọi loại văn bản</option></select>
+      <button id="csv" type="button">Tải CSV</button>
+    </div>
+    <p class="mo" id="dem" aria-live="polite"></p>
+    <ul class="ds" id="ds"></ul>
+  </section>
+</main>
+<footer class="khung">Trang tổng hợp để tra cứu nội bộ, không phải trang của cơ quan nhà nước và không thay thế văn bản gốc. Mục “Chờ kiểm tra” do hệ thống tự động ghi nhận, chưa có người xác nhận ngày hiệu lực.</footer>
+<script>
+const $=i=>document.getElementById(i);
+const NHAN={con:"Đang có hiệu lực",sap:"Sắp có hiệu lực",het:"Hết hiệu lực",cho:"Chờ kiểm tra"};
+const homNay=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Ho_Chi_Minh",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+const vn=d=>d?d.split("-").reverse().join("/"):"";
+const conNgay=d=>Math.round((Date.parse(d)-Date.parse(homNay))/864e5);
+const khongDau=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/gi,"d").toLowerCase();
+const tinhTrang=v=>!v.ngay_hieu_luc?"cho":v.ngay_het_hieu_luc&&v.ngay_het_hieu_luc<=homNay?"het":v.ngay_hieu_luc>homNay?"sap":"con";
+// Luôn dùng textContent để dữ liệu lấy từ bên ngoài không chèn được mã vào trang
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function lk(u,x){const a=el("a","",x);if(/^https:\/\//.test(u||"")){a.href=u;a.target="_blank";a.rel="noopener"}return a}
+let ds=[],hien=[];
+const lay=async f=>{const r=await fetch("data/"+f,{cache:"no-cache"});if(!r.ok)throw Error(f+" "+r.status);return r.json()};
+
+function veMoc(){
+  const m=[];
+  for(const v of ds){
+    if(v.ngay_hieu_luc>homNay)m.push([v.ngay_hieu_luc,v.ten+" có hiệu lực",v]);
+    if(v.ngay_het_hieu_luc>homNay)m.push([v.ngay_het_hieu_luc,v.ten+" hết hiệu lực",v]);
+    for(const k of v.moc_khac||[])if(k.ngay>homNay)m.push([k.ngay,k.noi_dung,v]);
+  }
+  m.sort((a,b)=>a[0].localeCompare(b[0]));
+  $("moc").replaceChildren(...m.map(([d,x,v])=>{
+    const li=el("li"),n=el("span","","");
+    n.append(x+" (",lk(v.nguon,v.so_hieu),")");
+    li.append(el("span","ngay",vn(d)),el("span","con","còn "+conNgay(d)+" ngày"),n);return li}));
+  if(!m.length)$("moc").append(el("li","trong","Chưa có mốc nào sắp tới."));
+}
+function ve(){
+  const q=khongDau($("q").value.trim());
+  hien=ds.filter(v=>(!q||khongDau([v.so_hieu,v.ten,v.ghi_chu,v.co_quan,...v.linh_vuc].join(" ")).includes(q))&&(!$("lv").value||v.linh_vuc.includes($("lv").value))&&(!$("st").value||v.tt===$("st").value)&&(!$("lo").value||v.loai===$("lo").value));
+  $("dem").textContent=hien.length+" / "+ds.length+" văn bản";
+  $("ds").replaceChildren(...hien.map(v=>{
+    const li=el("li"),a=el("div"),b=el("div","ben");
+    a.append(el("p","ten",v.ten),el("p","phu",[v.loai,v.so_hieu,v.co_quan,v.linh_vuc.join(", ")].filter(Boolean).join(" · ")));
+    if(v.ghi_chu)a.append(el("p","phu",v.ghi_chu));
+    const p=el("p","phu");p.append(lk(v.nguon,"Xem nguồn"));if(v.tep)p.append(" · ",lk(v.tep,"Tệp PDF"));a.append(p);
+    b.append(el("span","nhan "+v.tt,NHAN[v.tt]),el("p","","Ban hành: "+vn(v.ngay_ban_hanh)));
+    if(v.ngay_hieu_luc)b.append(el("p","","Hiệu lực: "+vn(v.ngay_hieu_luc)));
+    if(v.ngay_het_hieu_luc)b.append(el("p","","Hết hiệu lực: "+vn(v.ngay_het_hieu_luc)));
+    li.append(a,b);return li}));
+  if(!hien.length)$("ds").append(el("li","trong","Không có văn bản khớp bộ lọc. Hãy bỏ bớt điều kiện."));
+}
+$("csv").onclick=()=>{
+  const cot=["so_hieu","ten","loai","co_quan","linh_vuc","ngay_ban_hanh","ngay_hieu_luc","ngay_het_hieu_luc","tt","ghi_chu","nguon"];
+  const o=x=>{x=String(x??"");if(/^[=+\-@]/.test(x))x="'"+x;return '"'+x.replace(/"/g,'""')+'"'};
+  const s="\ufeff"+[cot.join(","),...hien.map(v=>cot.map(k=>o(k==="tt"?NHAN[v.tt]:k==="linh_vuc"?v.linh_vuc.join("; "):v[k])).join(","))].join("\r\n");
+  const a=el("a");a.href=URL.createObjectURL(new Blob([s],{type:"text/csv"}));a.download="van-ban-"+homNay+".csv";a.click();URL.revokeObjectURL(a.href)};
+for(const i of["q","lv","st","lo"])$(i).addEventListener("input",ve);
+(async()=>{
+  try{
+    const [tay,td,tt]=await Promise.all([lay("van-ban.json"),lay("tu-dong.json"),lay("trang-thai.json")]);
+    const co=new Set(tay.map(v=>v.so_hieu));
+    ds=[...tay,...td.filter(v=>!co.has(v.so_hieu))].map(v=>({...v,tt:tinhTrang(v)})).sort((a,b)=>b.ngay_ban_hanh.localeCompare(a.ngay_ban_hanh));
+    for(const [i,f] of[["lv",v=>v.linh_vuc],["lo",v=>[v.loai]]])for(const x of[...new Set(ds.flatMap(f))].sort((a,b)=>a.localeCompare(b,"vi")))$(i).append(new Option(x,x));
+    const luc=s=>vn(s.slice(0,10))+" "+s.slice(11,16);
+    $("tt").textContent=tt.thanh_cong?"Cập nhật tự động gần nhất: "+luc(tt.thanh_cong)+" (giờ Việt Nam)":"Chưa chạy cập nhật tự động lần nào.";
+    const tre=tt.thanh_cong&&Date.now()-Date.parse(tt.thanh_cong)>3*864e5;
+    if(tt.loi||tre){$("loi").hidden=false;$("loi").textContent=tt.loi?"Lần cập nhật tự động gần nhất bị lỗi. Dữ liệu bên dưới có thể chưa đầy đủ.":"Dữ liệu đã hơn 3 ngày chưa được cập nhật tự động."}
+    veMoc();ve();
+  }catch(e){$("tt").textContent="";$("loi").hidden=false;$("loi").textContent="Không tải được dữ liệu ("+e.message+"). Kiểm tra cú pháp các tệp trong thư mục data."}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "linh_vuc": {
+    "Đất đai": ["đất đai", "sử dụng đất", "giá đất", "thu hồi đất", "tiền thuê đất", "giao đất", "cho thuê đất", "quỹ đất", "tái định cư", "giải phóng mặt bằng", "lấn biển"],
+    "Quy hoạch": ["quy hoạch"],
+    "Xây dựng": ["luật xây dựng", "đầu tư xây dựng", "hoạt động xây dựng", "giấy phép xây dựng", "cấp phép xây dựng", "trật tự xây dựng", "công trình xây dựng", "chất lượng công trình", "vật liệu xây dựng", "hợp đồng xây dựng"],
+    "Nhà ở - BĐS": ["nhà ở", "bất động sản", "khu đô thị", "nhà chung cư"],
+    "Đầu tư": ["luật đầu tư", "chủ trương đầu tư", "dự án đầu tư", "đối tác công tư", "đấu thầu", "đầu tư nước ngoài", "xúc tiến đầu tư", "khu công nghiệp", "khu kinh tế", "cụm công nghiệp"],
+    "PCCC - Môi trường": ["phòng cháy", "bảo vệ môi trường", "đánh giá tác động môi trường", "giấy phép môi trường"],
+    "Hạ tầng - Hà Nội": ["đường sắt đô thị", "luật thủ đô", "thành phố hà nội"],
+    "Thương mại - Bán lẻ": ["siêu thị", "trung tâm thương mại", "bán lẻ", "phát triển chợ", "quản lý chợ"]
+  },
+  "loai_tru": ["bổ nhiệm", "kiện toàn", "khen thưởng", "nghỉ hưu", "kỷ luật", "quy hoạch cán bộ", "phê chuẩn kết quả bầu"]
+}
