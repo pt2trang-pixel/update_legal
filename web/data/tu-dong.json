@@ -12,18 +12,6 @@
     "phat_hien": "2026-12-22"
   },
   {
-    "so_hieu": "197/2026/VBHN-LQ-VPQH22/12/2026",
-    "ten": "Luật Quy hoạch",
-    "ngay_ban_hanh": "2026-12-22",
-    "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220791",
-    "tep": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/197-vbhn-vpqh.signed.pdf",
-    "loai": "Văn bản hợp nhất",
-    "linh_vuc": [
-      "Quy hoạch"
-    ],
-    "phat_hien": "2026-12-22"
-  },
-  {
     "so_hieu": "193/2026/VBHN-LQ-VPQH",
     "ten": "Luật Đầu tư theo phương thức đối tác công tư",
     "ngay_ban_hanh": "2026-12-21",
@@ -36,19 +24,7 @@
     "phat_hien": "2026-12-22"
   },
   {
-    "so_hieu": "193/2026/VBHN-LQ-VPQH21/12/2026",
-    "ten": "Luật Đầu tư theo phương thức đối tác công tư",
-    "ngay_ban_hanh": "2026-12-21",
-    "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220789",
-    "tep": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/193-vbhn-vpqh.signed.pdf",
-    "loai": "Văn bản hợp nhất",
-    "linh_vuc": [
-      "Đầu tư"
-    ],
-    "phat_hien": "2026-12-22"
-  },
-  {
-    "so_hieu": "190/2026/VBHN-LQ-VPQH21/12/2026",
+    "so_hieu": "190/2026/VBHN-LQ-VPQH",
     "ten": "Luật Thuế sử dụng đất phi nông nghiệp",
     "ngay_ban_hanh": "2026-12-21",
     "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220786",
@@ -56,6 +32,66 @@
     "loai": "Văn bản hợp nhất",
     "linh_vuc": [
       "Đất đai"
+    ],
+    "phat_hien": "2026-12-22"
+  },
+  {
+    "so_hieu": "187/2026/VBHN-LQ-VPQH",
+    "ten": "Luật Thương mại điện tử",
+    "ngay_ban_hanh": "2026-12-21",
+    "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220782",
+    "tep": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/187-vbhn-vpqh.signed.pdf",
+    "loai": "Văn bản hợp nhất",
+    "linh_vuc": [
+      "Thương mại - Bán lẻ"
+    ],
+    "phat_hien": "2026-12-22"
+  },
+  {
+    "so_hieu": "141/2026/VBHN-TT-BXD",
+    "ten": "Ban hành các Quy chuẩn kỹ thuật quốc gia về đường sắt",
+    "ngay_ban_hanh": "2026-12-21",
+    "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220777",
+    "tep": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/141-vbhn-bxd.signed.pdf",
+    "loai": "Văn bản hợp nhất",
+    "linh_vuc": [
+      "Hạ tầng - Hà Nội"
+    ],
+    "phat_hien": "2026-12-22"
+  },
+  {
+    "so_hieu": "2492/QĐ-TTg",
+    "ten": "Về việc chấm dứt hiệu lực thi hành của Quyết định số 84/QĐ-TTg ngày 19 tháng 01 năm 2018 của Thủ tướng Chính phủ phê duyệt Kế hoạch phát triển đô thị tăng trưởng xanh Việt Nam đến năm 2030",
+    "ngay_ban_hanh": "2026-12-18",
+    "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220734",
+    "tep": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2492_qdttg_18122026-signed.signed.pdf",
+    "loai": "Quyết định",
+    "linh_vuc": [
+      "Quy hoạch"
+    ],
+    "phat_hien": "2026-12-22"
+  },
+  {
+    "so_hieu": "2491/QĐ-TTg",
+    "ten": "Ban hành Kế hoạch triển khai thi hành Luật Đấu giá tài sản",
+    "ngay_ban_hanh": "2026-12-18",
+    "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220735",
+    "tep": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2491_qdttg_18122026-signed.signed.pdf",
+    "loai": "Quyết định",
+    "linh_vuc": [
+      "Đất đai"
+    ],
+    "phat_hien": "2026-12-22"
+  },
+  {
+    "so_hieu": "2488/QĐ-TTg",
+    "ten": "Ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Thương mại, Luật Cạnh tranh, Luật Quản lý ngoại thương và Luật Bảo vệ quyền lợi người tiêu dùng số 27/2026/QH16",
+    "ngay_ban_hanh": "2026-12-18",
+    "nguon": "https://vanban.chinhphu.vn/?pageid=27160&docid=220717",
+    "tep": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2488_qdttg_18122026-signed.signed.pdf",
+    "loai": "Quyết định",
+    "linh_vuc": [
+      "Thương mại - Bán lẻ"
     ],
     "phat_hien": "2026-12-22"
   }
