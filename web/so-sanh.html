@@ -79,6 +79,9 @@ table{border-collapse:collapse;width:100%;min-width:640px}th,td{text-align:left;
 .muc .moi{border-color:var(--m)}
 @media(max-width:760px){.th table{min-width:0}.th thead{display:none}.th tr{display:block;border-left:6px solid var(--m);padding:10px 12px;border-top:2px solid var(--mat)}.th td,.th tbody td:first-child{display:block;border:0;padding:3px 0}.th td[data-n]::before{content:attr(data-n) ": ";font-weight:400;color:var(--mo)}}
 @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.th{overflow:visible}.th tr{break-inside:avoid}}
+
+nav{align-items:center}.nn{width:auto;padding:5px 14px;margin-left:auto}
+@media print{.nn{display:none}}
 </style>
 </head>
 <body>
@@ -97,7 +100,7 @@ table{border-collapse:collapse;width:100%;min-width:640px}th,td{text-align:left;
     <div class="loc s">
       <input id="q" type="search" placeholder="Tìm chủ đề, điều khoản, nội dung" aria-label="Tìm kiếm">
       <select id="td" aria-label="Loại thay đổi"><option value="">Mọi loại thay đổi</option></select>
-      <select id="mu" aria-label="Mức ảnh hưởng"><option value="">Mọi mức ảnh hưởng</option><option>Cao</option><option>Trung bình</option><option>Thấp</option></select>
+      <select id="mu" aria-label="Mức ảnh hưởng"><option value="">Mọi mức ảnh hưởng</option><option value="Cao">Cao</option><option value="Trung bình">Trung bình</option><option value="Thấp">Thấp</option></select>
       <button id="csv" type="button">Tải CSV</button>
       <button type="button" onclick="print()">In</button>
     </div>
@@ -115,6 +118,7 @@ table{border-collapse:collapse;width:100%;min-width:640px}th,td{text-align:left;
   </section>
 </main>
 <footer class="khung">Trang tổng hợp để tra cứu, không thay thế văn bản gốc và không phải ý kiến pháp lý. Cần đối chiếu điều khoản gốc trước khi áp dụng cho từng dự án.</footer>
+<script src="i18n.js"></script>
 <script>
 const $=i=>document.getElementById(i);
 const NG={chinh_thuc:"bản chính thức",toan_van:"toàn văn trên trang tra cứu",phan_tich:"bài phân tích",tai_lieu_bo:"tài liệu của Bộ Xây dựng",chua:"chưa đối chiếu"};
@@ -122,52 +126,56 @@ const LOP={"Siết chặt":"t-siet","Nới lỏng":"t-noi","Cơ chế mới":"t-
 const BIEU={"Siết chặt":"▲","Nới lỏng":"▼","Cơ chế mới":"★","Giữ hoặc điều chỉnh nhẹ":"=","Dự thảo":"…"};
 const CHAM={"Cao":"●●●","Trung bình":"●●○","Thấp":"●○○"};
 const homNay=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Ho_Chi_Minh",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
-const nhan=x=>el("span","nhan "+LOP[x],BIEU[x]+" "+x);
-function o(ten,c,...n){const d=el("td",c);d.dataset.n=ten;d.append(...n);return d}
-function cham(m){const e=el("span","cham"),i=el("i","",CHAM[m]);i.setAttribute("aria-hidden","true");e.append(i,m);return e}
-function ngay(x){const h=x.hieu_luc??L.hieu_luc;if(!h)return["Chưa có"];const n=Math.round((Date.parse(h)-Date.parse(homNay))/864e5);return[vn(h)+" ",n>90?"":el("span",n>0?"gap":"mo2",n>0?"còn "+n+" ngày":"Đã hiệu lực")]}
+const nhan=x=>el("span","nhan "+LOP[x],BIEU[x]+" "+t(x));
+function o(ten,c,...n){const d=el("td",c);d.dataset.n=t(ten);d.append(...n);return d}
+function cham(m){const e=el("span","cham"),i=el("i","",CHAM[m]);i.setAttribute("aria-hidden","true");e.append(i,t(m));return e}
+function ngay(x){const h=x.hieu_luc??L.hieu_luc;if(!h)return[t("Chưa có")];const n=Math.round((Date.parse(h)-Date.parse(homNay))/864e5);return[vn(h)+" ",n>90?"":el("span",n>0?"gap":"mo2",n>0?t("còn {n} ngày",{n}):t("Đã hiệu lực"))]}
 const khongDau=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/gi,"d").toLowerCase();
-const vn=d=>d.split("-").reverse().join("/");
+const vn=ngayChu;
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 let D=[],L,hien=[];
-function ben(k,ten,b){const d=el("div",k);d.append(el("h4","",b.ten||ten),el("p","dieu",b.dieu),el("p","",b.noi_dung),el("p","phu","Nguồn: "+NG[b.nguon]));return d}
+function ben(k,ten,b){const d=el("div",k);d.append(el("h4","",b.ten||ten),el("p","dieu",b.dieu),el("p","",b.noi_dung),el("p","phu",t("Nguồn: ")+t(NG[b.nguon])));return d}
 function ve(){
   const q=khongDau($("q").value.trim());
   hien=L.so_sanh.filter(x=>(!q||khongDau([x.chu_de,x.cu.dieu,x.cu.noi_dung,x.moi.dieu,x.moi.noi_dung,x.y_nghia,x.viec_can_lam].join(" ")).includes(q))&&(!$("td").value||x.thay_doi===$("td").value)&&(!$("mu").value||x.muc===$("mu").value));
-  $("dem").textContent=hien.length+" / "+L.so_sanh.length+" nội dung";
+  $("dem").textContent=t("{a} / {b} nội dung",{a:hien.length,b:L.so_sanh.length});
   $("ds").replaceChildren(...hien.map(x=>{
     const a=el("article","muc "+LOP[x.thay_doi]),n=el("p","phu"),h=el("div","hai"),d=el("dl");
-    n.append(nhan(x.thay_doi),(x.hieu_luc?" Hiệu lực: "+vn(x.hieu_luc)+" ·":"")+" Ảnh hưởng: "+x.muc.toLowerCase()+" · "+(x.xac_nhan?"Đã xác nhận: "+x.xac_nhan:"Chưa có người xác nhận"));
+    n.append(nhan(x.thay_doi),(x.hieu_luc?" "+t("Hiệu lực: ")+vn(x.hieu_luc)+" ·":"")+" "+t("Ảnh hưởng")+": "+t(x.muc).toLowerCase()+" · "+(x.xac_nhan?t("Đã xác nhận: ")+x.xac_nhan:t("Chưa có người xác nhận")));
     h.append(ben("",L.cu,x.cu),ben("moi",L.moi,x.moi));
-    d.append(el("dt","","Ý nghĩa với dự án"),el("dd","",x.y_nghia),el("dt","","Việc cần làm"),el("dd","",x.viec_can_lam));
+    d.append(el("dt","",t("Ý nghĩa với dự án")),el("dd","",x.y_nghia),el("dt","",t("Việc cần làm")),el("dd","",x.viec_can_lam));
     a.id="muc-"+(L.so_sanh.indexOf(x)+1);a.append(el("h3","",x.chu_de),n,h,d);return a}));
   $("th").replaceChildren(...hien.map(x=>{const r=el("tr",LOP[x.thay_doi]),a=el("a","",x.chu_de),t=x.tom_tat||{cu:x.cu.noi_dung,moi:x.moi.noi_dung},c=el("td");a.href="#muc-"+(L.so_sanh.indexOf(x)+1);c.append(a);
     r.append(c,o("Trước đây","mo2",t.cu),o("Quy định mới","m",t.moi),o("Thay đổi","",nhan(x.thay_doi)),o("Ảnh hưởng","",cham(x.muc)),o("Hiệu lực","",...ngay(x)));return r}));
   for(const b of $("nhom").children)b.setAttribute("aria-pressed",b.dataset.k===$("td").value);
-  if(!hien.length)$("ds").append(el("p","muc trong","Không có nội dung khớp bộ lọc. Hãy bỏ bớt điều kiện."));
+  if(!hien.length)$("ds").append(el("p","muc trong",t("Không có nội dung khớp bộ lọc. Hãy bỏ bớt điều kiện.")));
 }
 function chon(id,luu){
   L=D.find(x=>x.id===id)||D[0];
   for(const b of $("tab").children)b.setAttribute("aria-pressed",b.dataset.id===L.id);
-  if(luu)history.replaceState(null,"","?luat="+L.id);
-  const p=el("p","phu","Nguồn: ");
+  if(luu)history.replaceState(null,"",themNN("?luat="+L.id));
+  const p=el("p","phu",t("Nguồn: "));
   L.nguon.forEach((g,i)=>{const a=el("a","",g.ten);if(/^https:\/\//.test(g.url))a.href=g.url;a.target="_blank";a.rel="noopener";p.append(i?" · ":"",a)});
-  $("dau").replaceChildren(el("p","ten",L.tieu_de||L.moi+" "+(L.quan_he||"thay thế")+" "+L.cu+", có hiệu lực từ "+vn(L.hieu_luc)+"."),el("p","phu",L.luu_y),p);
-  $("td").replaceChildren(new Option("Mọi loại thay đổi",""),...[...new Set(L.so_sanh.map(x=>x.thay_doi))].map(x=>new Option(x,x)));
-  $("nhom").replaceChildren(...Object.keys(LOP).filter(k=>L.so_sanh.some(x=>x.thay_doi===k)).map(k=>{const b=el("button",LOP[k]);b.type="button";b.dataset.k=k;b.append(el("b","",L.so_sanh.filter(x=>x.thay_doi===k).length),BIEU[k]+" "+k);b.onclick=()=>{$("td").value=$("td").value===k?"":k;ve()};return b}));
-  $("ct").replaceChildren(...L.chuyen_tiep.map(x=>{const r=el("tr"),c=el("td","",x.dieu);c.append(el("p","phu","Nguồn: "+NG[x.nguon]));r.append(el("td","",x.tinh_huong),el("td","",x.ap_dung),c);return r}));
+  $("dau").replaceChildren(el("p","ten",L.tieu_de||L.moi+" "+t(L.quan_he||"thay thế")+" "+L.cu+t(", có hiệu lực từ {x}.",{x:vn(L.hieu_luc)})),el("p","phu",L.luu_y),p);
+  $("td").replaceChildren(new Option(t("Mọi loại thay đổi"),""),...[...new Set(L.so_sanh.map(x=>x.thay_doi))].map(x=>new Option(t(x),x)));
+  $("nhom").replaceChildren(...Object.keys(LOP).filter(k=>L.so_sanh.some(x=>x.thay_doi===k)).map(k=>{const b=el("button",LOP[k]);b.type="button";b.dataset.k=k;b.append(el("b","",L.so_sanh.filter(x=>x.thay_doi===k).length),BIEU[k]+" "+t(k));b.onclick=()=>{$("td").value=$("td").value===k?"":k;ve()};return b}));
+  $("ct").replaceChildren(...L.chuyen_tiep.map(x=>{const r=el("tr"),c=el("td","",x.dieu);c.append(el("p","phu",t("Nguồn: ")+t(NG[x.nguon])));r.append(el("td","",x.tinh_huong),el("td","",x.ap_dung),c);return r}));
   ve();
 }
 $("csv").onclick=()=>{
   const o=x=>{x=String(x??"");if(/^[=+\-@]/.test(x))x="'"+x;return '"'+x.replace(/"/g,'""')+'"'};
   const h=["Chủ đề","Tóm tắt trước đây","Tóm tắt quy định mới","Điều khoản luật cũ","Nội dung luật cũ","Nguồn luật cũ","Điều khoản luật mới","Nội dung luật mới","Nguồn luật mới","Ngày hiệu lực","Loại thay đổi","Ảnh hưởng","Ý nghĩa","Việc cần làm","Xác nhận"];
-  const s="\ufeff"+[h,...hien.map(x=>[x.chu_de,x.tom_tat?.cu,x.tom_tat?.moi,x.cu.dieu,x.cu.noi_dung,NG[x.cu.nguon],x.moi.dieu,x.moi.noi_dung,NG[x.moi.nguon],vn(x.hieu_luc??L.hieu_luc)||"Chưa có",x.thay_doi,x.muc,x.y_nghia,x.viec_can_lam,x.xac_nhan])].map(r=>r.map(o).join(",")).join("\r\n");
+  const s="\ufeff"+[h.map(x=>t(x)),...hien.map(x=>[x.chu_de,x.tom_tat?.cu,x.tom_tat?.moi,x.cu.dieu,x.cu.noi_dung,t(NG[x.cu.nguon]),x.moi.dieu,x.moi.noi_dung,t(NG[x.moi.nguon]),vn(x.hieu_luc??L.hieu_luc)||t("Chưa có"),t(x.thay_doi),t(x.muc),x.y_nghia,x.viec_can_lam,x.xac_nhan])].map(r=>r.map(o).join(",")).join("\r\n");
   const a=el("a");a.href=URL.createObjectURL(new Blob([s],{type:"text/csv"}));a.download="so-sanh-"+L.id+".csv";a.click();URL.revokeObjectURL(a.href)};
 for(const i of["q","td","mu"])$(i).addEventListener("input",ve);
+const CHU=new Set(["ten","cu","moi","luu_y","tieu_de","dieu","noi_dung","chu_de","y_nghia","viec_can_lam","tinh_huong","ap_dung"]);
+// Dịch các trường hiển thị; giữ nguyên mã như thay_doi, muc, nguon, id
+function dich(v,k){return typeof v==="string"?CHU.has(k)?t(v):v:Array.isArray(v)?v.map(x=>dich(x,k)):v&&typeof v==="object"?Object.fromEntries(Object.entries(v).map(([a,b])=>[a,dich(b,a)])):v}
 (async()=>{try{
-  const r=await fetch("data/so-sanh.json",{cache:"no-cache"});if(!r.ok)throw Error(r.status);D=await r.json();
+  await napNgonNgu();
+  const r=await fetch("data/so-sanh.json",{cache:"no-cache"});if(!r.ok)throw Error(r.status);D=dich(await r.json());
   $("tab").replaceChildren(...D.map(x=>{const b=el("button","",x.ten);b.type="button";b.dataset.id=x.id;b.onclick=()=>chon(x.id,true);return b}));
-  chon(new URLSearchParams(location.search).get("luat"));
+  chon(new URLSearchParams(location.search).get("luat"));baoThieu();
 }catch(e){$("loi").hidden=false;$("loi").textContent="Không tải được dữ liệu so sánh ("+e.message+"). Kiểm tra cú pháp tệp data/so-sanh.json."}})();
 </script>
 </body>

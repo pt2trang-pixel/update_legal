@@ -43,6 +43,9 @@ button{cursor:pointer;color:var(--chinh);font-weight:600;white-space:nowrap}
 .trong{padding:28px 18px;text-align:center;color:var(--mo)}
 footer.khung{border-top:1px solid var(--ke);padding:20px 20px 40px;font-size:.88rem;color:var(--mo)}
 @media(max-width:760px){.loc{grid-template-columns:1fr 1fr}.loc input{grid-column:1/-1}.ds>li{grid-template-columns:1fr}.moc li{grid-template-columns:auto 1fr;gap:2px 14px}.moc li>:last-child{grid-column:1/-1}}
+
+nav{align-items:center}.nn{width:auto;padding:5px 14px;margin-left:auto}
+@media print{.nn{display:none}}
 </style>
 </head>
 <body>
@@ -71,11 +74,12 @@ footer.khung{border-top:1px solid var(--ke);padding:20px 20px 40px;font-size:.88
   </section>
 </main>
 <footer class="khung">Trang tổng hợp để tra cứu nội bộ, không phải trang của cơ quan nhà nước và không thay thế văn bản gốc. Mục “Chờ kiểm tra” do hệ thống tự động ghi nhận, chưa có người xác nhận ngày hiệu lực.</footer>
+<script src="i18n.js"></script>
 <script>
 const $=i=>document.getElementById(i);
 const NHAN={con:"Đang có hiệu lực",sap:"Sắp có hiệu lực",het:"Hết hiệu lực",cho:"Chờ kiểm tra"};
 const homNay=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Ho_Chi_Minh",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
-const vn=d=>d?d.split("-").reverse().join("/"):"";
+const vn=ngayChu;
 const conNgay=d=>Math.round((Date.parse(d)-Date.parse(homNay))/864e5);
 const khongDau=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/gi,"d").toLowerCase();
 const tinhTrang=v=>!v.ngay_hieu_luc?"cho":v.ngay_het_hieu_luc&&v.ngay_het_hieu_luc<=homNay?"het":v.ngay_hieu_luc>homNay?"sap":"con";
@@ -88,49 +92,50 @@ const lay=async f=>{const r=await fetch("data/"+f,{cache:"no-cache"});if(!r.ok)t
 function veMoc(){
   const m=[];
   for(const v of ds){
-    if(v.ngay_hieu_luc>homNay)m.push([v.ngay_hieu_luc,v.ten+" có hiệu lực",v]);
-    if(v.ngay_het_hieu_luc>homNay)m.push([v.ngay_het_hieu_luc,v.ten+" hết hiệu lực",v]);
+    if(v.ngay_hieu_luc>homNay)m.push([v.ngay_hieu_luc,t("{x} có hiệu lực",{x:v.ten}),v]);
+    if(v.ngay_het_hieu_luc>homNay)m.push([v.ngay_het_hieu_luc,t("{x} hết hiệu lực",{x:v.ten}),v]);
     for(const k of v.moc_khac||[])if(k.ngay>homNay)m.push([k.ngay,k.noi_dung,v]);
   }
   m.sort((a,b)=>a[0].localeCompare(b[0]));
   $("moc").replaceChildren(...m.map(([d,x,v])=>{
     const li=el("li"),n=el("span","","");
     n.append(x+" (",lk(v.nguon,v.so_hieu),")");
-    li.append(el("span","ngay",vn(d)),el("span","con","còn "+conNgay(d)+" ngày"),n);return li}));
-  if(!m.length)$("moc").append(el("li","trong","Chưa có mốc nào sắp tới."));
+    li.append(el("span","ngay",vn(d)),el("span","con",t("còn {n} ngày",{n:conNgay(d)})),n);return li}));
+  if(!m.length)$("moc").append(el("li","trong",t("Chưa có mốc nào sắp tới.")));
 }
 function ve(){
   const q=khongDau($("q").value.trim());
-  hien=ds.filter(v=>(!q||khongDau([v.so_hieu,v.ten,v.ghi_chu,v.co_quan,...v.linh_vuc].join(" ")).includes(q))&&(!$("lv").value||v.linh_vuc.includes($("lv").value))&&(!$("st").value||v.tt===$("st").value)&&(!$("lo").value||v.loai===$("lo").value));
-  $("dem").textContent=hien.length+" / "+ds.length+" văn bản";
+  hien=ds.filter(v=>(!q||khongDau([v.so_hieu,v.ten,v.ghi_chu,t(v.co_quan),...v.linh_vuc.map(x=>t(x))].join(" ")).includes(q))&&(!$("lv").value||v.linh_vuc.includes($("lv").value))&&(!$("st").value||v.tt===$("st").value)&&(!$("lo").value||v.loai===$("lo").value));
+  $("dem").textContent=t("{a} / {b} văn bản",{a:hien.length,b:ds.length});
   $("ds").replaceChildren(...hien.map(v=>{
     const li=el("li"),a=el("div"),b=el("div","ben");
-    a.append(el("p","ten",v.ten),el("p","phu",[v.loai,v.so_hieu,v.co_quan,v.linh_vuc.join(", ")].filter(Boolean).join(" · ")));
+    a.append(el("p","ten",v.ten),el("p","phu",[t(v.loai),v.so_hieu,t(v.co_quan),v.linh_vuc.map(x=>t(x)).join(", ")].filter(Boolean).join(" · ")));
     if(v.ghi_chu)a.append(el("p","phu",v.ghi_chu));
-    const p=el("p","phu");p.append(lk(v.nguon,"Xem nguồn"));if(v.so_sanh){const c=el("a","","Xem so sánh");c.href="so-sanh.html?luat="+encodeURIComponent(v.so_sanh);p.append(" · ",c)}if(v.tep)p.append(" · ",lk(v.tep,"Tệp PDF"));a.append(p);
-    b.append(el("span","nhan "+v.tt,NHAN[v.tt]),el("p","","Ban hành: "+vn(v.ngay_ban_hanh)));
-    if(v.ngay_hieu_luc)b.append(el("p","","Hiệu lực: "+vn(v.ngay_hieu_luc)));
-    if(v.ngay_het_hieu_luc)b.append(el("p","","Hết hiệu lực: "+vn(v.ngay_het_hieu_luc)));
+    const p=el("p","phu");p.append(lk(v.nguon,t("Xem nguồn")));if(v.so_sanh){const c=el("a","",t("Xem so sánh"));c.href=themNN("so-sanh.html?luat="+encodeURIComponent(v.so_sanh));p.append(" · ",c)}if(v.tep)p.append(" · ",lk(v.tep,t("Tệp PDF")));a.append(p);
+    b.append(el("span","nhan "+v.tt,t(NHAN[v.tt])),el("p","",t("Ban hành: ")+vn(v.ngay_ban_hanh)));
+    if(v.ngay_hieu_luc)b.append(el("p","",t("Hiệu lực: ")+vn(v.ngay_hieu_luc)));
+    if(v.ngay_het_hieu_luc)b.append(el("p","",t("Hết hiệu lực: ")+vn(v.ngay_het_hieu_luc)));
     li.append(a,b);return li}));
-  if(!hien.length)$("ds").append(el("li","trong","Không có văn bản khớp bộ lọc. Hãy bỏ bớt điều kiện."));
+  if(!hien.length)$("ds").append(el("li","trong",t("Không có văn bản khớp bộ lọc. Hãy bỏ bớt điều kiện.")));
 }
 $("csv").onclick=()=>{
   const cot=["so_hieu","ten","loai","co_quan","linh_vuc","ngay_ban_hanh","ngay_hieu_luc","ngay_het_hieu_luc","tt","ghi_chu","nguon"];
   const o=x=>{x=String(x??"");if(/^[=+\-@]/.test(x))x="'"+x;return '"'+x.replace(/"/g,'""')+'"'};
-  const s="\ufeff"+[cot.join(","),...hien.map(v=>cot.map(k=>o(k==="tt"?NHAN[v.tt]:k==="linh_vuc"?v.linh_vuc.join("; "):v[k])).join(","))].join("\r\n");
+  const s="\ufeff"+[cot.join(","),...hien.map(v=>cot.map(k=>o(k==="tt"?t(NHAN[v.tt]):k==="linh_vuc"?v.linh_vuc.map(x=>t(x)).join("; "):k==="loai"||k==="co_quan"?t(v[k]):v[k])).join(","))].join("\r\n");
   const a=el("a");a.href=URL.createObjectURL(new Blob([s],{type:"text/csv"}));a.download="van-ban-"+homNay+".csv";a.click();URL.revokeObjectURL(a.href)};
 for(const i of["q","lv","st","lo"])$(i).addEventListener("input",ve);
 (async()=>{
   try{
+    await napNgonNgu();
     const [tay,td,tt]=await Promise.all([lay("van-ban.json"),lay("tu-dong.json"),lay("trang-thai.json")]);
     const co=new Set(tay.map(v=>v.so_hieu));
-    ds=[...tay,...td.filter(v=>!co.has(v.so_hieu))].map(v=>({...v,tt:tinhTrang(v)})).sort((a,b)=>b.ngay_ban_hanh.localeCompare(a.ngay_ban_hanh));
-    for(const [i,f] of[["lv",v=>v.linh_vuc],["lo",v=>[v.loai]]])for(const x of[...new Set(ds.flatMap(f))].sort((a,b)=>a.localeCompare(b,"vi")))$(i).append(new Option(x,x));
+    ds=[...tay,...td.filter(v=>!co.has(v.so_hieu))].map(v=>({...v,ten:t(v.ten),ghi_chu:t(v.ghi_chu),moc_khac:(v.moc_khac||[]).map(k=>({...k,noi_dung:t(k.noi_dung)})),tt:tinhTrang(v)})).sort((a,b)=>b.ngay_ban_hanh.localeCompare(a.ngay_ban_hanh));
+    for(const [i,f] of[["lv",v=>v.linh_vuc],["lo",v=>[v.loai]]])for(const x of[...new Set(ds.flatMap(f))].sort((a,b)=>a.localeCompare(b,"vi")))$(i).append(new Option(t(x),x));
     const luc=s=>vn(s.slice(0,10))+" "+s.slice(11,16);
-    $("tt").textContent=tt.thanh_cong?"Cập nhật tự động gần nhất: "+luc(tt.thanh_cong)+" (giờ Việt Nam)":"Chưa chạy cập nhật tự động lần nào.";
+    $("tt").textContent=tt.thanh_cong?t("Cập nhật tự động gần nhất: {x} (giờ Việt Nam)",{x:luc(tt.thanh_cong)}):t("Chưa chạy cập nhật tự động lần nào.");
     const tre=tt.thanh_cong&&Date.now()-Date.parse(tt.thanh_cong)>3*864e5;
-    if(tt.loi||tre){$("loi").hidden=false;$("loi").textContent=tt.loi?"Lần cập nhật tự động gần nhất bị lỗi. Dữ liệu bên dưới có thể chưa đầy đủ.":"Dữ liệu đã hơn 3 ngày chưa được cập nhật tự động."}
-    veMoc();ve();
+    if(tt.loi||tre){$("loi").hidden=false;$("loi").textContent=t(tt.loi?"Lần cập nhật tự động gần nhất bị lỗi. Dữ liệu bên dưới có thể chưa đầy đủ.":"Dữ liệu đã hơn 3 ngày chưa được cập nhật tự động.")}
+    veMoc();ve();baoThieu();
   }catch(e){$("tt").textContent="";$("loi").hidden=false;$("loi").textContent="Không tải được dữ liệu ("+e.message+"). Kiểm tra cú pháp các tệp trong thư mục data."}
 })();
 </script>

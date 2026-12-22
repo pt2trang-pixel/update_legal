@@ -69,6 +69,10 @@ class KiemTra(unittest.TestCase):
             for x in luat["chuyen_tiep"]:
                 self.assertTrue(x["tinh_huong"] and x["ap_dung"] and x["dieu"])
 
+    def test_ban_dich(self):
+        td = json.loads((GOC / "web/data/en.json").read_text("utf-8"))
+        self.assertTrue(all(isinstance(v, str) and v for v in td.values()))
+
 
 if __name__ == "__main__":
     unittest.main()
