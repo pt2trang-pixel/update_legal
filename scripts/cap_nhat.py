@@ -28,8 +28,8 @@ def gon(s):
 
 
 def chuan_so(s):
-    """'589/TB- VPCP' -> '589/TB-VPCP'"""
-    return re.sub(r"\s+", "", gon(s))
+    """'589/TB- VPCP 23/11/2026' -> '589/TB-VPCP' (trang nguồn chèn ngày ẩn sau số hiệu)"""
+    return re.sub(r"\d{2}/\d{2}/\d{4}$", "", re.sub(r"\s+", "", gon(s)))
 
 
 class BoDoc(HTMLParser):
@@ -126,7 +126,10 @@ def chay(html=None, thu_muc=DU_LIEU):
         if not ds:
             raise ValueError("Không đọc được văn bản nào; có thể cổng thông tin đã đổi giao diện.")
         cau_hinh = json.loads(TU_KHOA.read_text("utf-8"))
-        kho = {v["so_hieu"] + v["ngay_ban_hanh"]: v for v in doc_json(thu_muc / "tu-dong.json", [])}
+        kho = {}
+        for v in doc_json(thu_muc / "tu-dong.json", []):
+            v["so_hieu"] = chuan_so(v["so_hieu"])  # tự dọn bản ghi cũ bị dính ngày
+            kho.setdefault(v["so_hieu"] + v["ngay_ban_hanh"], v)
         moi = 0
         for v in ds:
             lv = phan_loai(v["ten"], cau_hinh)
