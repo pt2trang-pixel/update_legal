@@ -16,6 +16,8 @@ Trang web tĩnh chạy miễn phí trên GitHub Pages, tự lấy văn bản m�
 | Tệp | Nội dung | Ai sửa |
 |---|---|---|
 | `web/data/van-ban.json` | Danh mục đã kiểm tra, có ngày hiệu lực | Người phụ trách |
+| `web/data/so-sanh.json` | Nội dung so sánh luật mới, luật cũ | Người phụ trách |
+| `web/so-sanh.html` | Trang so sánh | Khi cần |
 | `web/data/tu-dong.json` | Văn bản hệ thống tự ghi nhận | Hệ thống |
 | `scripts/tu_khoa.json` | Từ khóa lọc theo lĩnh vực | Người phụ trách |
 | `scripts/cap_nhat.py` | Mã lấy dữ liệu | Khi nguồn đổi giao diện |
@@ -61,3 +63,11 @@ Sửa dòng `cron` trong `cap-nhat.yml`. GitHub dùng giờ UTC, chậm hơn Vi�
 ## Lưu ý
 
 Trang và kho Public ai cũng xem được. Không đưa thông tin dự án, hợp đồng hay ý kiến pháp lý nội bộ vào đây.
+
+## Trang so sánh luật
+
+Nội dung nằm trong `web/data/so-sanh.json`. Mỗi luật có hai danh sách: `so_sanh` (từng chủ đề) và `chuyen_tiep` (tình huống nào áp dụng luật nào).
+
+- `nguon` của mỗi bên: `chinh_thuc` (đã đọc bản chính thức), `toan_van` (toàn văn trên trang tra cứu), `phan_tich` (bài phân tích), `chua` (chưa đối chiếu).
+- Khi đã đọc văn bản gốc và xác nhận một dòng, đổi `"xac_nhan": null` thành `"xac_nhan": "Họ tên, 05/01/2027"`.
+- Thêm luật mới: sao chép một khối luật, đổi `id`, rồi thêm `"so_sanh": "id-do"` vào văn bản tương ứng trong `van-ban.json`.

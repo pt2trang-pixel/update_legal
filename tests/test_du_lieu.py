@@ -48,6 +48,20 @@ class KiemTra(unittest.TestCase):
                 for m in v.get("moc_khac", []):
                     date.fromisoformat(m["ngay"])
 
+    def test_so_sanh(self):
+        ds = json.loads((GOC / "web/data/so-sanh.json").read_text("utf-8"))
+        nguon = {"chinh_thuc", "toan_van", "phan_tich", "chua"}
+        for luat in ds:
+            date.fromisoformat(luat["hieu_luc"])
+            for x in luat["so_sanh"]:
+                with self.subTest(x["chu_de"]):
+                    self.assertIn(x["muc"], {"Cao", "Trung bình", "Thấp"})
+                    for ben in ("cu", "moi"):
+                        self.assertTrue(x[ben]["dieu"] and x[ben]["noi_dung"])
+                        self.assertIn(x[ben]["nguon"], nguon)
+            for x in luat["chuyen_tiep"]:
+                self.assertTrue(x["tinh_huong"] and x["ap_dung"] and x["dieu"])
+
 
 if __name__ == "__main__":
     unittest.main()

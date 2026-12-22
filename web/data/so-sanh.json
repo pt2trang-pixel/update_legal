@@ -1,0 +1,754 @@
+[
+ {
+  "id": "dat-dai",
+  "ten": "Luật Đất đai",
+  "cu": "Luật Đất đai 31/2024/QH15",
+  "moi": "Luật Đất đai 47/2026/QH16",
+  "hieu_luc": "2027-07-01",
+  "nguon": [
+   {
+    "ten": "Luật mới: bản chính thức, Cổng TTĐT Chính phủ",
+    "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dat-dai-so-47-2026-qh16-119261221150316149.htm"
+   },
+   {
+    "ten": "Luật mới: toàn văn dạng chữ",
+    "url": "https://luatvietnam.vn/dat-dai/luat-dat-dai-2026-so-47-2026-qh16-459283-d1.html"
+   },
+   {
+    "ten": "Luật cũ: toàn văn",
+    "url": "https://luatvietnam.vn/dat-dai/luat-dat-dai-2024-so-31-2024-qh15-296638-d1.html"
+   }
+  ],
+  "luu_y": "Từ 01/01/2026 đến khi luật mới áp dụng, nhiều quy định của Luật 2024 được thực hiện cùng Nghị quyết 254/2025/QH15. Khi xác định \"luật cũ\" phải đọc cả hai văn bản.",
+  "so_sanh": [
+   {
+    "chu_de": "Dự án chậm tiến độ, không đưa đất vào sử dụng",
+    "cu": {
+     "dieu": "Khoản 8 Điều 81",
+     "noi_dung": "Đất dự án không sử dụng 12 tháng liên tục từ khi nhận bàn giao, hoặc chậm 24 tháng so với tiến độ, thì được gia hạn tối đa 24 tháng và nộp thêm tiền cho thời gian gia hạn. Hết gia hạn vẫn không đưa đất vào sử dụng thì bị thu hồi, không bồi thường.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 6 Điều 72; khoản 7 Điều 36",
+     "noi_dung": "Đến hạn hoàn thành theo chủ trương đầu tư hoặc IRC mà chưa xong thì phải nộp tiền sử dụng đất, tiền thuê đất tăng thêm cho phần diện tích chậm, đến khi hoàn thành hoặc chấm dứt dự án. Trừ bất khả kháng, trở ngại khách quan. Căn cứ thu hồi đất do bỏ hoang tại khoản 7 Điều 36 chỉ nêu đất nông nghiệp và loại trừ đất dự án đầu tư.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Cao",
+    "y_nghia": "Rủi ro chuyển từ bị thu hồi đất sang chi phí tài chính kéo dài, không ấn định thời gian tối đa. Mốc tính là tiến độ ghi trong chủ trương đầu tư hoặc IRC. Cần kiểm tra thêm rủi ro bị chấm dứt dự án theo Luật Đầu tư.",
+    "viec_can_lam": "Rà soát tiến độ trên chủ trương đầu tư và IRC của từng dự án; làm thủ tục điều chỉnh tiến độ trước 01/7/2027 nếu có nguy cơ chậm. Theo dõi nghị định quy định mức thu.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Cơ chế xác định giá đất",
+    "cu": {
+     "dieu": "Điều 159, Điều 160",
+     "noi_dung": "Tồn tại song song bảng giá đất và giá đất cụ thể. Giá đất cụ thể dùng cho giao đất không đấu giá với tổ chức, thuê đất trả tiền một lần, gia hạn, bồi thường. Bảng giá đất do HĐND cấp tỉnh quyết định, cập nhật hằng năm.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Điều 76; khoản 4 Điều 109",
+     "noi_dung": "Dùng thống nhất bảng giá đất và hệ số điều chỉnh để tính thu ngân sách từ đất, giá khởi điểm đấu giá và tiền bồi thường. HĐND cấp tỉnh quyết định định kỳ 03 năm một lần, được điều chỉnh khi hạ tầng, quy hoạch thay đổi.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Cao",
+    "y_nghia": "Chi phí đất dễ dự báo hơn, nhưng phụ thuộc bảng giá và hệ số của từng tỉnh. Cơ chế mới áp dụng từ 01/01/2028, không phải 01/7/2027.",
+    "viec_can_lam": "Lập kịch bản chi phí đất cho hồ sơ có thời điểm định giá trước và sau 01/01/2028. Theo dõi dự thảo bảng giá, hệ số của tỉnh có dự án.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Tiền thuê đất trả hằng năm",
+    "cu": {
+     "dieu": "Khoản 2 Điều 153",
+     "noi_dung": "Đơn giá ổn định theo chu kỳ 05 năm. Chu kỳ sau tính theo bảng giá đất; mức tăng không quá tỷ lệ Chính phủ quy định và không quá CPI của 05 năm trước.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Điểm h khoản 1 Điều 72",
+     "noi_dung": "Giữ chu kỳ 05 năm và trần tăng theo CPI. Chu kỳ sau tính theo bảng giá đất nhân hệ số điều chỉnh.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Trung bình",
+    "y_nghia": "Trần tăng theo CPI được giữ. Điểm cần kiểm tra là đơn giá của chu kỳ có tính thêm hệ số điều chỉnh.",
+    "viec_can_lam": "Lập danh sách hợp đồng thuê đất hằng năm và ngày hết chu kỳ 05 năm.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Thời điểm định giá khi cơ quan nhà nước giải quyết chậm",
+    "cu": {
+     "dieu": "Điều 155",
+     "noi_dung": "Cơ quan có thẩm quyền phải ban hành giá đất cụ thể trong 180 ngày kể từ thời điểm định giá.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Điểm h khoản 3 Điều 72",
+     "noi_dung": "Nếu cơ quan chậm làm thủ tục và ảnh hưởng quyền của người sử dụng đất, thời điểm định giá là thời điểm đáng lẽ phải hoàn thành thủ tục và phải ghi rõ trong quyết định. Không áp dụng với thủ tục gia hạn.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Cao",
+    "y_nghia": "Có căn cứ để không phải chịu giá cao hơn do cơ quan xử lý chậm.",
+    "viec_can_lam": "Lưu đầy đủ giấy hẹn, biên nhận và ngày hồ sơ hợp lệ của mọi thủ tục đất đai.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Nhận chuyển quyền sử dụng đất để làm dự án",
+    "cu": {
+     "dieu": "Điều 127",
+     "noi_dung": "Được thỏa thuận nhận quyền sử dụng đất trong các trường hợp luật định, phải phù hợp quy hoạch và có văn bản chấp thuận của cơ quan cấp tỉnh.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 1, khoản 2 Điều 58",
+     "noi_dung": "Áp dụng khi dự án không thuộc diện thu hồi đất, hoặc thuộc diện thu hồi nhưng không dùng vốn ngân sách và nhà đầu tư chọn nhận chuyển quyền. Cần văn bản chấp thuận của UBND cấp tỉnh. Dự án nhà ở thương mại chỉ được nhận chuyển quyền đất ở. Đất do Nhà nước quản lý xen trong dự án, không tách được, được thu hồi để giao cho nhà đầu tư không qua đấu giá, đấu thầu.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Cao",
+    "y_nghia": "Dự án thương mại, dịch vụ tiếp tục có thể gom đất qua thỏa thuận. Dự án nhà ở thương mại bị giới hạn ở đất ở.",
+    "viec_can_lam": "Kiểm tra loại đất và văn bản chấp thuận của từng khu đất. Với nhà ở thương mại, kiểm tra thêm cơ chế thí điểm tại Nghị quyết 171/2024/QH15 còn áp dụng thế nào.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Thu hồi phần đất còn lại khi thỏa thuận đạt trên 75%",
+    "cu": {
+     "dieu": "Điều 79; Điều 3 Nghị quyết 254/2025/QH15",
+     "noi_dung": "Luật 2024 không có quy định này; cơ chế được bổ sung bởi Nghị quyết 254/2025/QH15.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Điểm i khoản 4 Điều 34; khoản 8 Điều 55",
+     "noi_dung": "Hết thời hạn (kể cả gia hạn) mà đã nhận chuyển quyền trên 75% diện tích và trên 75% số người sử dụng đất thì HĐND cấp tỉnh xem xét thu hồi phần còn lại để giao, cho thuê cho chủ đầu tư. Phần đất này được giao không qua đấu giá, đấu thầu.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Cao",
+    "y_nghia": "Cơ chế thí điểm được đưa vào luật. Phải đạt đồng thời cả hai tỷ lệ.",
+    "viec_can_lam": "Theo dõi riêng tỷ lệ diện tích và tỷ lệ số người đã thỏa thuận; ghi thời hạn trong văn bản chấp thuận vào tiến độ dự án.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Căn cứ thu hồi đất",
+    "cu": {
+     "dieu": "Điểm a khoản 1 Điều 80",
+     "noi_dung": "Căn cứ gồm kế hoạch sử dụng đất hằng năm cấp huyện.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Khoản 1 Điều 35",
+     "noi_dung": "Phải thuộc trường hợp tại Điều 33 hoặc Điều 34 và đáp ứng một điều kiện: có quyết định, chấp thuận đầu tư của cấp trung ương; là dự án đầu tư công đặc biệt, khẩn cấp; hoặc nằm trong danh mục thu hồi đất được HĐND cấp tỉnh thông qua.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Cao",
+    "y_nghia": "Danh mục do HĐND cấp tỉnh thông qua trở thành khâu quyết định đối với dự án địa phương.",
+    "viec_can_lam": "Đưa kỳ họp HĐND cấp tỉnh vào tiến độ pháp lý của dự án cần thu hồi đất.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Quy hoạch, kế hoạch sử dụng đất",
+    "cu": {
+     "dieu": "Điều 60 đến Điều 77",
+     "noi_dung": "Hệ thống quy hoạch, kế hoạch sử dụng đất nhiều cấp.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Điều 30; khoản 1 Điều 110",
+     "noi_dung": "Chỉ còn quy hoạch sử dụng đất quốc gia, quốc phòng, an ninh; không lập riêng cấp tỉnh, cấp xã. Khi điều chỉnh quy hoạch tỉnh phải xác định chỉ tiêu sử dụng đất đến từng xã.",
+     "nguon": "toan_van"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Cao",
+    "y_nghia": "Sự phù hợp quy hoạch của khu đất sẽ xét theo quy hoạch tỉnh và quy hoạch chung, thay vì kế hoạch sử dụng đất hằng năm.",
+    "viec_can_lam": "Kiểm tra khu đất của dự án trong hồ sơ điều chỉnh quy hoạch tỉnh và quy hoạch chung cấp xã.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Hiệu lực thông báo thu hồi đất",
+    "cu": {
+     "dieu": "Khoản 5 Điều 85",
+     "noi_dung": "Thông báo thu hồi đất có hiệu lực 12 tháng.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Khoản 4 Điều 38",
+     "noi_dung": "Giữ 12 tháng; bổ sung nghĩa vụ gia hạn khi hết hiệu lực mà chưa có quyết định thu hồi và dự án vẫn tiếp tục. Thời gian gia hạn không quá 12 tháng.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Trung bình",
+    "y_nghia": "Tránh khoảng trống pháp lý khi GPMB kéo dài hơn một năm.",
+    "viec_can_lam": "Đặt nhắc việc trước ngày thông báo thu hồi đất hết hiệu lực.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Thu hồi đất trước khi duyệt phương án bồi thường",
+    "cu": {
+     "dieu": "Khoản 6 Điều 91",
+     "noi_dung": "Phương án bồi thường và bố trí tái định cư phải hoàn thành trước quyết định thu hồi đất. Nghị quyết 254/2025/QH15 có quy định riêng cần đối chiếu.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 5 Điều 38",
+     "noi_dung": "Được ra quyết định thu hồi trước nếu không phải bố trí tái định cư, phương án đã niêm yết và thuộc một trường hợp: dự án quan trọng quốc gia, đầu tư công khẩn cấp; trên 75% người sử dụng đất đồng ý; hoặc người dân tự nguyện bàn giao.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Trung bình",
+    "y_nghia": "Có thể rút ngắn đường găng GPMB khi đồng thuận cao.",
+    "viec_can_lam": "Lập hồ sơ chứng minh tỷ lệ đồng ý ngay từ bước niêm yết.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Tỷ lệ bồi thường về đất",
+    "cu": {
+     "dieu": "Cần kiểm tra",
+     "noi_dung": "Chưa đối chiếu được quy định tương ứng.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Điểm e khoản 2 Điều 72",
+     "noi_dung": "UBND cấp tỉnh quy định tỷ lệ bồi thường phù hợp thực tế; tỷ lệ bồi thường về đất không thấp hơn 01.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Trung bình",
+    "y_nghia": "Địa phương có thể quy định mức bồi thường cao hơn giá tính theo bảng giá nhân hệ số, làm tăng chi phí GPMB.",
+    "viec_can_lam": "Dự phòng chi phí GPMB theo tỷ lệ lớn hơn 01 cho đến khi tỉnh ban hành quy định.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Đấu thầu lựa chọn nhà đầu tư có sử dụng đất",
+    "cu": {
+     "dieu": "Điều 126",
+     "noi_dung": "Áp dụng theo Điều 126. Sau khi trúng thầu, thời hạn hoàn thành bồi thường, hỗ trợ, tái định cư là 36 tháng.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Điều 56",
+     "noi_dung": "Áp dụng cho khu đô thị, khu dân cư nông thôn thuộc danh mục HĐND cấp tỉnh quyết định theo tiêu chí về quy mô, tính chất; và dự án thu hồi đất phải đấu thầu theo luật chuyên ngành.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Trung bình",
+    "y_nghia": "HĐND cấp tỉnh quyết định dự án nào đấu thầu. Trường hợp còn lại từ quỹ đất Nhà nước thu hồi về nguyên tắc phải đấu giá.",
+    "viec_can_lam": "Theo dõi tiêu chí và danh mục đấu thầu của HĐND cấp tỉnh.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Đấu giá không thành lần thứ hai",
+    "cu": {
+     "dieu": "Khoản 6 Điều 124",
+     "noi_dung": "Được giao, cho thuê không qua đấu giá nhưng chỉ trong 12 tháng kể từ lần đấu giá thứ hai không thành.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 3 Điều 57",
+     "noi_dung": "Đấu giá lần hai không thành thì được giao, cho thuê không đấu giá, không đấu thầu, theo quy định của Chính phủ. Luật không nêu giới hạn 12 tháng.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Trung bình",
+    "y_nghia": "Thêm cơ hội tiếp cận quỹ đất đấu giá không thành.",
+    "viec_can_lam": "Theo dõi nghị định vì điều kiện cụ thể do Chính phủ quy định.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Tổ chức kinh tế có vốn nước ngoài nhận chuyển nhượng dự án bất động sản",
+    "cu": {
+     "dieu": "Cần kiểm tra",
+     "noi_dung": "Chưa đối chiếu đầy đủ quy định tương ứng.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Khoản 2 Điều 50; khoản 7 Điều 55; điểm a khoản 3 Điều 72",
+     "noi_dung": "Được giao, cho thuê đất không qua đấu giá, đấu thầu. Không xác định lại giá đất, không tính lại tiền sử dụng đất, tiền thuê đất đã tính cho bên chuyển nhượng.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Cao",
+    "y_nghia": "Giảm rủi ro phát sinh nghĩa vụ tài chính đất đai trong giao dịch M&A dự án có bên mua là doanh nghiệp FDI.",
+    "viec_can_lam": "Đưa nội dung này vào danh mục thẩm định pháp lý và mô hình tài chính của giao dịch M&A.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Thời hạn và gia hạn sử dụng đất dự án",
+    "cu": {
+     "dieu": "Điều 172",
+     "noi_dung": "Tối đa 50 năm, một số trường hợp 70 năm. Hồ sơ gia hạn phải nộp chậm nhất 06 tháng trước khi hết hạn; nộp muộn nhìn chung không được gia hạn.",
+     "nguon": "toan_van"
+    },
+    "moi": {
+     "dieu": "Khoản 2, khoản 3 Điều 81",
+     "noi_dung": "Tối đa 50 năm, trường hợp đặc biệt 70 năm. Được gia hạn nếu mục đích sử dụng còn phù hợp quy hoạch và có nhu cầu. Nếu quy hoạch đã thay đổi nhưng đất chưa bị thu hồi, người sử dụng đất được đề xuất dự án mới theo quy hoạch, không qua đấu giá, đấu thầu. Chậm bàn giao không do lỗi người sử dụng thì tính từ ngày bàn giao thực địa.",
+     "nguon": "chinh_thuc"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Cao",
+    "y_nghia": "Vị thế của người đang sử dụng đất tốt hơn khi hết hạn thuê.",
+    "viec_can_lam": "Lập danh sách đất thuê hết hạn trong 5 năm tới. Vẫn giữ mốc nộp hồ sơ trước 06 tháng cho đến khi có nghị định.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Miễn, giảm tiền đất với đất thương mại, dịch vụ",
+    "cu": {
+     "dieu": "Cần kiểm tra",
+     "noi_dung": "Chưa đối chiếu được quy định tương ứng.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Khoản 2 Điều 74",
+     "noi_dung": "Không áp dụng miễn, giảm cho đất làm nhà ở thương mại và đất thương mại, dịch vụ, trừ khi luật khác có quy định khác.",
+     "nguon": "toan_van"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Cao",
+    "y_nghia": "Mô hình tài chính của dự án thương mại, dịch vụ không nên tính ưu đãi tiền đất nếu chưa có căn cứ ở luật khác.",
+    "viec_can_lam": "Rà soát ưu đãi tiền thuê đất đang hưởng và căn cứ pháp lý của từng dự án.",
+    "xac_nhan": null
+   }
+  ],
+  "chuyen_tiep": [
+   {
+    "tinh_huong": "Thu hồi đất, đến 01/7/2027 chưa có quyết định phê duyệt phương án bồi thường",
+    "ap_dung": "Bồi thường, hỗ trợ, tái định cư theo luật mới",
+    "dieu": "Khoản 4 Điều 110",
+    "nguon": "chinh_thuc"
+   },
+   {
+    "tinh_huong": "Dự án chỉ còn một phần diện tích chưa duyệt phương án bồi thường",
+    "ap_dung": "Cơ quan thu hồi chọn quy định đã áp dụng trước đó hoặc luật mới, theo hướng có lợi hơn cho người có đất",
+    "dieu": "Khoản 4 Điều 110",
+    "nguon": "chinh_thuc"
+   },
+   {
+    "tinh_huong": "Đã có quyết định thu hồi và phương án được duyệt nhưng chưa làm xong",
+    "ap_dung": "Tiếp tục theo phương án đã duyệt. Nếu duyệt quá 03 năm mà chưa chi trả thì phải rà soát, điều chỉnh, lập lại hoặc hủy",
+    "dieu": "Khoản 5 Điều 110",
+    "nguon": "chinh_thuc"
+   },
+   {
+    "tinh_huong": "Dự án theo Luật Đất đai 2013 thuộc diện giao đất không đấu giá, đã chọn nhà đầu tư từ 01/7/2014 đến trước 01/8/2024, nay phù hợp quy hoạch",
+    "ap_dung": "Được tiếp tục thủ tục, không phải đấu giá, đấu thầu",
+    "dieu": "Điểm a khoản 3 Điều 110",
+    "nguon": "chinh_thuc"
+   },
+   {
+    "tinh_huong": "Nộp hồ sơ hợp lệ lựa chọn nhà đầu tư trước 01/8/2024 và được chọn trước 01/01/2025",
+    "ap_dung": "Được tiếp tục thủ tục, không phải đấu giá, đấu thầu",
+    "dieu": "Điểm b khoản 3 Điều 110",
+    "nguon": "chinh_thuc"
+   },
+   {
+    "tinh_huong": "Đã có văn bản xác định không đưa đất vào sử dụng nhưng chưa có quyết định thu hồi",
+    "ap_dung": "Xử lý theo luật mới",
+    "dieu": "Khoản 10 Điều 110",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Hồ sơ thủ tục đất đai nộp trước 01/7/2027 nhưng chưa có quyết định",
+    "ap_dung": "Theo pháp luật tại thời điểm nộp; người nộp có thể đề nghị áp dụng luật mới",
+    "dieu": "Khoản 15 Điều 110",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Thời điểm định giá đất trước 01/01/2028",
+    "ap_dung": "Theo Luật Đất đai 2024 và Nghị quyết 254/2025/QH15",
+    "dieu": "Khoản 1 Điều 111; khoản 4 Điều 109",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Nghị quyết 254/2025/QH15",
+    "ap_dung": "Hết hiệu lực từ 01/7/2027, trừ một số nội dung về quỹ đất thanh toán hợp đồng BT; quy định giá đất áp dụng đến hết 31/12/2027",
+    "dieu": "Khoản 3, khoản 4 Điều 109",
+    "nguon": "chinh_thuc"
+   },
+   {
+    "tinh_huong": "Quy định về giao dịch phải công chứng (sửa Điều 3 Luật Công chứng)",
+    "ap_dung": "Có hiệu lực sớm, từ 01/01/2027",
+    "dieu": "Điều 108; khoản 5 Điều 109",
+    "nguon": "chinh_thuc"
+   }
+  ]
+ },
+ {
+  "id": "kinh-doanh-bds",
+  "ten": "Luật Kinh doanh bất động sản",
+  "cu": "Luật Kinh doanh bất động sản 29/2023/QH15",
+  "moi": "Luật Kinh doanh bất động sản 48/2026/QH16",
+  "hieu_luc": "2027-07-01",
+  "nguon": [
+   {
+    "ten": "Luật mới: toàn văn",
+    "url": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Kinh-doanh-bat-dong-san-2026-so-48-2026-QH16-725985.aspx"
+   },
+   {
+    "ten": "Bài so sánh 10 điểm mới",
+    "url": "https://luatvietnam.vn/dat-dai-nha-o/diem-moi-cua-luat-kinh-doanh-bat-dong-san-2026-567-117003-article.html"
+   },
+   {
+    "ten": "Luật cũ: toàn văn",
+    "url": "https://vbpl.vn/van-ban/chi-tiet/luat-kinh-doanh-bat-dong-san-so-29-2023-qh15--169027"
+   }
+  ],
+  "luu_y": "Phần này lấy từ trang tra cứu và bài phân tích, chưa đối chiếu với bản có chữ ký.",
+  "so_sanh": [
+   {
+    "chu_de": "Thu tiền trước khi đủ điều kiện kinh doanh",
+    "cu": {
+     "dieu": "Khoản 5 Điều 23",
+     "noi_dung": "Giới hạn tiền đặt cọc tối đa 5% giá bán đối với bất động sản hình thành trong tương lai đã đủ điều kiện kinh doanh.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Khoản 4 Điều 10; khoản 5 Điều 18",
+     "noi_dung": "Cấm thu tiền dưới mọi hình thức để bảo đảm ký hợp đồng khi bất động sản chưa đủ điều kiện kinh doanh. Giữ mức cọc tối đa 5% khi đã đủ điều kiện.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Cao",
+    "y_nghia": "Không còn chỗ cho các khoản giữ chỗ, booking trước thời điểm đủ điều kiện mở bán.",
+    "viec_can_lam": "Rà soát mẫu thỏa thuận giữ chỗ, hợp đồng môi giới và kế hoạch dòng tiền bán hàng.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Chuyển nhượng dự án đang thế chấp",
+    "cu": {
+     "dieu": "Điểm e khoản 1 Điều 40",
+     "noi_dung": "Phải giải chấp trước khi chuyển nhượng.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Điểm e khoản 1 Điều 31",
+     "noi_dung": "Bổ sung ngoại lệ: bên nhận chuyển nhượng và bên nhận thế chấp cùng đồng ý, hoặc bên nhận chuyển nhượng trở thành bên thế chấp.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Cao",
+    "y_nghia": "Rút ngắn cấu trúc giao dịch M&A dự án có vay vốn, giảm nhu cầu vốn cầu nối để giải chấp.",
+    "viec_can_lam": "Bổ sung phương án ba bên với ngân hàng vào cấu trúc giao dịch.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Thẩm quyền cho phép chuyển nhượng dự án",
+    "cu": {
+     "dieu": "Điều 41",
+     "noi_dung": "Thủ tướng Chính phủ hoặc UBND cấp tỉnh, tùy cấp quyết định, chấp thuận dự án.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Điều 32",
+     "noi_dung": "Dự án có chủ trương đầu tư theo pháp luật đầu tư thì theo thủ tục đầu tư. Trường hợp còn lại do Chủ tịch UBND cấp tỉnh quyết định.",
+     "nguon": "toan_van"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Cao",
+    "y_nghia": "Thẩm quyền chuyển từ tập thể UBND sang cá nhân Chủ tịch UBND cấp tỉnh.",
+    "viec_can_lam": "Xác định dự án thuộc nhánh nào trước khi lập kế hoạch chuyển nhượng.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Vốn chủ sở hữu của tổ chức kinh doanh theo dự án",
+    "cu": {
+     "dieu": "Khoản 2 Điều 9",
+     "noi_dung": "Tối thiểu 20% tổng vốn đầu tư với dự án dưới 20 ha, 15% với dự án từ 20 ha.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Khoản 2 Điều 6",
+     "noi_dung": "Giữ mức 20% và 15%; phải bảo đảm tỷ lệ dư nợ tín dụng, trái phiếu doanh nghiệp trên vốn chủ sở hữu.",
+     "nguon": "toan_van"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Trung bình",
+    "y_nghia": "Ngưỡng vốn không đổi.",
+    "viec_can_lam": "Kiểm tra vốn chủ sở hữu theo từng dự án khi doanh nghiệp làm nhiều dự án cùng lúc.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Trả lời về điều kiện mở bán nhà hình thành trong tương lai",
+    "cu": {
+     "dieu": "Khoản 4 Điều 24",
+     "noi_dung": "15 ngày.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Khoản 4 Điều 19",
+     "noi_dung": "08 ngày; 15 ngày nếu phải lấy ý kiến Bộ Quốc phòng, Bộ Công an.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Trung bình",
+    "y_nghia": "Rút ngắn gần một nửa thời gian chờ mở bán.",
+    "viec_can_lam": "Cập nhật thời lượng thủ tục trong tiến độ.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Thanh toán theo tiến độ",
+    "cu": {
+     "dieu": "Khoản 3 Điều 25",
+     "noi_dung": "Phần còn lại thanh toán khi bên mua được cấp Giấy chứng nhận.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Điều 20",
+     "noi_dung": "Lần đầu không quá 30% gồm cả tiền cọc; trước bàn giao không quá 70%, doanh nghiệp có vốn nước ngoài không quá 50%; trước khi cấp Giấy chứng nhận không quá 95%.",
+     "nguon": "toan_van"
+    },
+    "thay_doi": "Giữ hoặc điều chỉnh nhẹ",
+    "muc": "Cao",
+    "y_nghia": "Doanh nghiệp FDI bị giới hạn thu 50% trước bàn giao, ảnh hưởng dòng tiền.",
+    "viec_can_lam": "Kiểm tra lịch thanh toán trong mô hình tài chính theo loại hình chủ đầu tư.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Bảo lãnh nghĩa vụ tài chính",
+    "cu": {
+     "dieu": "Khoản 1 Điều 26",
+     "noi_dung": "Phải được ngân hàng chấp thuận bảo lãnh trước khi bán.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Khoản 1, khoản 6 Điều 21",
+     "noi_dung": "Xác định cụ thể các khoản được bảo lãnh. Chủ đầu tư chỉ được nhận tiền sau khi bên mua nhận thư bảo lãnh.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Trung bình",
+    "y_nghia": "Thời điểm thu tiền gắn với việc phát hành thư bảo lãnh.",
+    "viec_can_lam": "Đưa bước phát hành thư bảo lãnh vào quy trình thu tiền.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Chuyển nhượng hợp đồng mua nhà có sẵn",
+    "cu": {
+     "dieu": "Khoản 1 Điều 49",
+     "noi_dung": "Chưa bao gồm hợp đồng mua nhà ở, công trình có sẵn chưa có Giấy chứng nhận.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Khoản 1 Điều 38",
+     "noi_dung": "Bổ sung các hợp đồng này vào diện được chuyển nhượng.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Trung bình",
+    "y_nghia": "Tăng thanh khoản. Hợp đồng ký trước 01/7/2027 không thuộc diện chuyển nhượng theo luật cũ thì vẫn không được chuyển nhượng.",
+    "viec_can_lam": "Rà soát điều khoản chuyển nhượng trong hợp đồng mẫu.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Mã định danh điện tử của bất động sản",
+    "cu": {
+     "dieu": "Điều 71 đến Điều 76",
+     "noi_dung": "Quy định chung về hệ thống thông tin nhà ở và thị trường bất động sản.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Khoản 3 Điều 9; Điều 54",
+     "noi_dung": "Bất động sản đã được cấp mã phải dùng mã khi giao dịch.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Trung bình",
+    "y_nghia": "Thêm một dữ liệu bắt buộc trong hợp đồng và hồ sơ giao dịch.",
+    "viec_can_lam": "Bổ sung trường mã định danh vào hệ thống dữ liệu dự án.",
+    "xac_nhan": null
+   }
+  ],
+  "chuyen_tiep": [
+   {
+    "tinh_huong": "Hồ sơ chuyển nhượng dự án hợp lệ nộp theo luật cũ nhưng chưa có kết quả",
+    "ap_dung": "Tiếp tục theo luật cũ; nếu nộp lại sau 01/7/2027 thì theo luật mới",
+    "dieu": "Khoản 4 Điều 63",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Dự án được UBND hoặc Chủ tịch UBND cấp tỉnh chấp thuận chủ trương trước 01/7/2027",
+    "ap_dung": "Chủ tịch UBND cấp tỉnh quyết định cho phép chuyển nhượng",
+    "dieu": "Khoản 5 Điều 63",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Hợp đồng kinh doanh bất động sản ký trước 01/7/2027",
+    "ap_dung": "Tiếp tục theo luật tại thời điểm ký; nội dung sửa đổi, bổ sung sau đó phải theo luật mới",
+    "dieu": "Khoản 6 Điều 63",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Nhà hình thành trong tương lai đã đủ điều kiện bán nhưng chưa ký hợp đồng",
+    "ap_dung": "Không phải làm lại thủ tục tại khoản 4 Điều 19, nhưng phải công khai thông tin theo Điều 4 trước khi ký",
+    "dieu": "Khoản 1 Điều 63",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Dự án đã được cho phép phân lô bán nền trước 01/7/2027",
+    "ap_dung": "Tiếp tục theo văn bản đã cấp, đồng thời đáp ứng Điều 23, khoản 1 Điều 24 và Điều 25",
+    "dieu": "Khoản 8 Điều 63",
+    "nguon": "toan_van"
+   }
+  ]
+ },
+ {
+  "id": "nha-o",
+  "ten": "Luật Nhà ở",
+  "cu": "Luật Nhà ở 27/2023/QH15",
+  "moi": "Luật Nhà ở 56/2026/QH16",
+  "hieu_luc": "2027-07-01",
+  "nguon": [
+   {
+    "ten": "Luật mới: toàn văn",
+    "url": "https://luatvietnam.vn/dat-dai/luat-nha-o-2026-so-56-2026-qh16-459284-d1.html"
+   },
+   {
+    "ten": "Bài so sánh 8 điểm mới",
+    "url": "https://luatvietnam.vn/linh-vuc-khac/diem-moi-cua-luat-nha-o-2026-so-56-2026-qh16-883-116849-article.html"
+   }
+  ],
+  "luu_y": "Phần so sánh lấy từ bài phân tích, chưa đối chiếu với bản có chữ ký.",
+  "so_sanh": [
+   {
+    "chu_de": "Nghĩa vụ của chủ đầu tư dự án nhà ở thương mại",
+    "cu": {
+     "dieu": "Khoản 2 Điều 83",
+     "noi_dung": "Dành quỹ đất phát triển nhà ở xã hội.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Khoản 1, khoản 2 Điều 25",
+     "noi_dung": "UBND cấp tỉnh quyết định việc dành một phần đất ở để làm nhà ở cho thuê, nhà ở xã hội. Chính phủ quy định tỷ lệ.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Cao",
+    "y_nghia": "Nghĩa vụ mở rộng sang nhà ở cho thuê. Chưa có tỷ lệ cụ thể.",
+    "viec_can_lam": "Chạy kịch bản tỷ lệ quỹ đất trong mô hình tài chính; theo dõi nghị định.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Nhà ở cho thuê",
+    "cu": {
+     "dieu": "Cần kiểm tra",
+     "noi_dung": "Chưa đối chiếu được quy định tương ứng.",
+     "nguon": "chua"
+    },
+    "moi": {
+     "dieu": "Chương IV, Điều 32",
+     "noi_dung": "Có chương riêng: tạo lập bằng vốn nhà nước qua Quỹ nhà ở, hoặc bằng vốn ngoài nhà nước.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Trung bình",
+    "y_nghia": "Mở thêm phân khúc đầu tư. Luật Đất đai mới cho giao đất không đấu giá, đấu thầu với nhà đầu tư được chọn làm nhà ở cho thuê.",
+    "viec_can_lam": "Đánh giá cơ hội cùng điểm n khoản 3 Điều 55 Luật Đất đai 47/2026/QH16.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Bán lại nhà ở xã hội",
+    "cu": {
+     "dieu": "Điểm e khoản 1 Điều 89",
+     "noi_dung": "Sau 05 năm từ khi trả đủ tiền, được bán theo cơ chế thị trường nếu đã có Giấy chứng nhận.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Điểm e khoản 1 Điều 68",
+     "noi_dung": "Sau 05 năm vẫn chỉ được bán cho người đủ điều kiện mua nhà ở xã hội. Trong 05 năm, giá không vượt giá hợp đồng.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Trung bình",
+    "y_nghia": "Giảm động cơ mua đầu cơ, có thể ảnh hưởng sức mua.",
+    "viec_can_lam": "Cập nhật nội dung tư vấn và hợp đồng nhà ở xã hội.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Cho thuê căn hộ để lưu trú ngắn ngày",
+    "cu": {
+     "dieu": "Điểm c khoản 8 Điều 3",
+     "noi_dung": "Cấm dùng căn hộ vào mục đích không phải để ở.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Điểm c khoản 5 Điều 3; Điều 12; Điều 13",
+     "noi_dung": "Cho phép có điều kiện: bảo đảm an ninh trật tự và theo quy chế do Bộ trưởng Bộ Xây dựng ban hành.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Nới lỏng",
+    "muc": "Trung bình",
+    "y_nghia": "Có cơ sở pháp lý cho mô hình lưu trú trong chung cư.",
+    "viec_can_lam": "Chờ quy chế trước khi đưa vào phương án khai thác.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Chỗ để xe ô tô trong chung cư",
+    "cu": {
+     "dieu": "Khoản 2 Điều 144",
+     "noi_dung": "Người mua căn hộ quyết định mua hoặc thuê chỗ để xe ô tô.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Khoản 2 Điều 97",
+     "noi_dung": "Chỗ để ô tô theo quy chuẩn thuộc sở hữu chung. Phần ngoài sở hữu chung thuộc chủ đầu tư và không được tính chi phí vào giá bán căn hộ.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Siết chặt",
+    "muc": "Trung bình",
+    "y_nghia": "Ảnh hưởng doanh thu bán chỗ để xe và diện tích hầm.",
+    "viec_can_lam": "Tính lại phương án kinh doanh tầng hầm.",
+    "xac_nhan": null
+   },
+   {
+    "chu_de": "Nhà chung cư hết thời hạn sử dụng",
+    "cu": {
+     "dieu": "Điều 58",
+     "noi_dung": "Thời hạn theo hồ sơ thiết kế và kết luận kiểm định.",
+     "nguon": "phan_tich"
+    },
+    "moi": {
+     "dieu": "Điều 106",
+     "noi_dung": "Làm rõ quyền của chủ sở hữu: tham gia xây dựng mới, đóng góp kinh phí, được sử dụng diện tích đất để cải tạo, xây dựng lại.",
+     "nguon": "phan_tich"
+    },
+    "thay_doi": "Cơ chế mới",
+    "muc": "Thấp",
+    "y_nghia": "Tác động chủ yếu đến dự án cải tạo chung cư cũ.",
+    "viec_can_lam": "Xem xét khi nghiên cứu dự án cải tạo chung cư.",
+    "xac_nhan": null
+   }
+  ],
+  "chuyen_tiep": [
+   {
+    "tinh_huong": "Dự án nhà ở thương mại đã có quyết định trước 01/7/2027",
+    "ap_dung": "Nghĩa vụ nhà ở xã hội theo văn bản đã duyệt; nếu điều chỉnh làm tăng diện tích đất ở thì bổ sung nghĩa vụ tương ứng",
+    "dieu": "Khoản 3 Điều 129",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Dự án nhà ở xã hội đã được duyệt",
+    "ap_dung": "Hưởng ưu đãi theo văn bản cũ, hoặc chọn ưu đãi mới cao hơn cho thời gian còn lại",
+    "dieu": "Khoản 4 Điều 129",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Đang xét duyệt, ký hợp đồng nhà ở xã hội dở dang",
+    "ap_dung": "Tiếp tục theo pháp luật cũ",
+    "dieu": "Khoản 8 Điều 129",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Chỗ để xe đã mua, thuê theo luật cũ",
+    "ap_dung": "Giữ nguyên hợp đồng",
+    "dieu": "Khoản 11 Điều 129",
+    "nguon": "toan_van"
+   },
+   {
+    "tinh_huong": "Đang đấu thầu dự án cải tạo chung cư, chưa có kết quả",
+    "ap_dung": "UBND cấp tỉnh quyết định tiếp tục theo luật cũ hoặc chọn theo luật mới",
+    "dieu": "Khoản 12 Điều 129",
+    "nguon": "toan_van"
+   }
+  ]
+ }
+]

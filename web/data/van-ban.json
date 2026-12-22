@@ -11,17 +11,18 @@
     "ngay_hieu_luc": "2027-07-01",
     "ngay_het_hieu_luc": null,
     "nguon": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dat-dai-so-47-2026-qh16-119261221150316149.htm",
-    "ghi_chu": "Thay thế Luật Đất đai 2024. Khoản 4 và khoản 5 Điều 109 có mốc hiệu lực riêng.",
+    "ghi_chu": "Thay thế Luật Đất đai 2024. Mốc riêng: Điều 108 từ 01/01/2027; bảng giá đất, hệ số điều chỉnh từ 01/01/2028.",
     "moc_khac": [
       {
         "ngay": "2027-01-01",
-        "noi_dung": "Luật Đất đai (sửa đổi): một số quy định có hiệu lực sớm; cần đối chiếu khoản 4, 5 Điều 109"
+        "noi_dung": "Điều 108 Luật Đất đai (sửa đổi): quy định mới về giao dịch phải công chứng có hiệu lực"
       },
       {
         "ngay": "2028-01-01",
         "noi_dung": "Áp dụng bảng giá đất và hệ số điều chỉnh giá đất theo Luật mới"
       }
-    ]
+    ],
+    "so_sanh": "dat-dai"
   },
   {
     "so_hieu": "56/2026/QH16",
@@ -36,7 +37,8 @@
     "ngay_het_hieu_luc": null,
     "nguon": "https://chinhsachcuocsong.vnanet.vn/ky-hop-thu-2-quoc-hoi-khoa-xvi-thong-qua-luat-nha-o-sua-doi-va-luat-kinh-doanh-bat-dong-san-sua-doi/102380.html",
     "ghi_chu": "",
-    "moc_khac": []
+    "moc_khac": [],
+    "so_sanh": "nha-o"
   },
   {
     "so_hieu": "48/2026/QH16",
@@ -51,7 +53,8 @@
     "ngay_het_hieu_luc": null,
     "nguon": "https://danchuphapluat.vn/nhieu-quy-dinh-moi-huong-toi-minh-bach-hoa-thi-truong-bat-dong-san-10942.html",
     "ghi_chu": "",
-    "moc_khac": []
+    "moc_khac": [],
+    "so_sanh": "kinh-doanh-bds"
   },
   {
     "so_hieu": "49/2026/NĐ-CP",
@@ -96,7 +99,12 @@
     "ngay_het_hieu_luc": null,
     "nguon": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Nghi-quyet-254-2025-QH15-chinh-sach-thao-go-kho-khan-trong-to-chuc-thi-hanh-Luat-Dat-dai-684580.aspx",
     "ghi_chu": "Điểm b khoản 3 Điều 12 có hiệu lực từ 11/12/2025.",
-    "moc_khac": []
+    "moc_khac": [
+      {
+        "ngay": "2027-07-01",
+        "noi_dung": "Nghị quyết tháo gỡ vướng mắc Luật Đất đai hết hiệu lực, trừ một số nội dung; quy định giá đất áp dụng đến hết 31/12/2027"
+      }
+    ]
   },
   {
     "so_hieu": "143/2025/QH15",
