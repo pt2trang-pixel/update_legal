@@ -44,7 +44,8 @@ button{cursor:pointer;color:var(--chinh);font-weight:600;white-space:nowrap}
 footer.khung{border-top:1px solid var(--ke);padding:20px 20px 40px;font-size:.88rem;color:var(--mo)}
 @media(max-width:760px){.loc{grid-template-columns:1fr 1fr}.loc input{grid-column:1/-1}.ds>li{grid-template-columns:1fr}.moc li{grid-template-columns:auto 1fr;gap:2px 14px}.moc li>:last-child{grid-column:1/-1}}
 
-nav{align-items:center}.nn{width:auto;padding:5px 14px;margin-left:auto}
+nav{align-items:center;flex-wrap:wrap}.nn{display:flex;gap:6px;margin-left:auto}.nn button{width:auto;padding:5px 12px}.nn [aria-current]{background:var(--chinh);color:var(--nen);border-color:var(--chinh)}
+:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
 @media print{.nn{display:none}}
 </style>
 </head>

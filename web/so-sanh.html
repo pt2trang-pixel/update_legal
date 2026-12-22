@@ -80,7 +80,8 @@ table{border-collapse:collapse;width:100%;min-width:640px}th,td{text-align:left;
 @media(max-width:760px){.th table{min-width:0}.th thead{display:none}.th tr{display:block;border-left:6px solid var(--m);padding:10px 12px;border-top:2px solid var(--mat)}.th td,.th tbody td:first-child{display:block;border:0;padding:3px 0}.th td[data-n]::before{content:attr(data-n) ": ";font-weight:400;color:var(--mo)}}
 @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.th{overflow:visible}.th tr{break-inside:avoid}}
 
-nav{align-items:center}.nn{width:auto;padding:5px 14px;margin-left:auto}
+nav{align-items:center;flex-wrap:wrap}.nn{display:flex;gap:6px;margin-left:auto}.nn button{width:auto;padding:5px 12px}.nn [aria-current]{background:var(--chinh);color:var(--nen);border-color:var(--chinh)}
+:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
 @media print{.nn{display:none}}
 </style>
 </head>
