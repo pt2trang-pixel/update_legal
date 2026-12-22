@@ -37,7 +37,11 @@
     "muc": "Cao",
     "y_nghia": "Rủi ro chuyển từ bị thu hồi đất sang chi phí tài chính kéo dài, không ấn định thời gian tối đa. Mốc tính là tiến độ ghi trong chủ trương đầu tư hoặc IRC. Cần kiểm tra thêm rủi ro bị chấm dứt dự án theo Luật Đầu tư. Đất dự án chậm tiến độ còn nằm trong định nghĩa đất bỏ hoang, nên có thể chịu thêm thuế suất 0,2% (xem thẻ Thuế sử dụng đất phi nông nghiệp).",
     "viec_can_lam": "Rà soát tiến độ trên chủ trương đầu tư và IRC của từng dự án; làm thủ tục điều chỉnh tiến độ trước 01/7/2027 nếu có nguy cơ chậm. Theo dõi nghị định quy định mức thu.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Gia hạn tối đa 24 tháng, sau đó thu hồi đất",
+     "moi": "Nộp thêm tiền đất đến khi hoàn thành"
+    }
    },
    {
     "chu_de": "Cơ chế xác định giá đất",
@@ -55,7 +59,12 @@
     "muc": "Cao",
     "y_nghia": "Chi phí đất dễ dự báo hơn, nhưng phụ thuộc bảng giá và hệ số của từng tỉnh. Cơ chế mới áp dụng từ 01/01/2028, không phải 01/7/2027.",
     "viec_can_lam": "Lập kịch bản chi phí đất cho hồ sơ có thời điểm định giá trước và sau 01/01/2028. Theo dõi dự thảo bảng giá, hệ số của tỉnh có dự án.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Bảng giá đất và giá đất cụ thể",
+     "moi": "Bảng giá × hệ số, 3 năm một lần, từ 2028"
+    },
+    "hieu_luc": "2028-01-01"
    },
    {
     "chu_de": "Tiền thuê đất trả hằng năm",
@@ -73,7 +82,11 @@
     "muc": "Trung bình",
     "y_nghia": "Trần tăng theo CPI được giữ. Điểm cần kiểm tra là đơn giá của chu kỳ có tính thêm hệ số điều chỉnh.",
     "viec_can_lam": "Lập danh sách hợp đồng thuê đất hằng năm và ngày hết chu kỳ 05 năm.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Ổn định 5 năm, theo bảng giá",
+     "moi": "Giữ 5 năm, theo bảng giá × hệ số"
+    }
    },
    {
     "chu_de": "Thời điểm định giá khi cơ quan nhà nước giải quyết chậm",
@@ -91,7 +104,11 @@
     "muc": "Cao",
     "y_nghia": "Có căn cứ để không phải chịu giá cao hơn do cơ quan xử lý chậm.",
     "viec_can_lam": "Lưu đầy đủ giấy hẹn, biên nhận và ngày hồ sơ hợp lệ của mọi thủ tục đất đai.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Ban hành giá trong 180 ngày",
+     "moi": "Cơ quan chậm thì tính giá tại ngày đáng lẽ phải xong"
+    }
    },
    {
     "chu_de": "Nhận chuyển quyền sử dụng đất để làm dự án",
@@ -109,7 +126,11 @@
     "muc": "Cao",
     "y_nghia": "Dự án thương mại, dịch vụ tiếp tục có thể gom đất qua thỏa thuận. Dự án nhà ở thương mại bị giới hạn ở đất ở.",
     "viec_can_lam": "Kiểm tra loại đất và văn bản chấp thuận của từng khu đất. Với nhà ở thương mại, kiểm tra thêm cơ chế thí điểm tại Nghị quyết 171/2024/QH15 còn áp dụng thế nào.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Thỏa thuận, cần cấp tỉnh chấp thuận",
+     "moi": "Giữ; nhà ở thương mại chỉ nhận đất ở"
+    }
    },
    {
     "chu_de": "Thu hồi phần đất còn lại khi thỏa thuận đạt trên 75%",
@@ -127,7 +148,11 @@
     "muc": "Cao",
     "y_nghia": "Cơ chế thí điểm được đưa vào luật. Phải đạt đồng thời cả hai tỷ lệ.",
     "viec_can_lam": "Theo dõi riêng tỷ lệ diện tích và tỷ lệ số người đã thỏa thuận; ghi thời hạn trong văn bản chấp thuận vào tiến độ dự án.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Theo Nghị quyết 254/2025/QH15",
+     "moi": "Đưa vào luật: trên 75% diện tích và 75% số người"
+    }
    },
    {
     "chu_de": "Căn cứ thu hồi đất",
@@ -145,7 +170,11 @@
     "muc": "Cao",
     "y_nghia": "Danh mục do HĐND cấp tỉnh thông qua trở thành khâu quyết định đối với dự án địa phương.",
     "viec_can_lam": "Đưa kỳ họp HĐND cấp tỉnh vào tiến độ pháp lý của dự án cần thu hồi đất.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Kế hoạch sử dụng đất hằng năm cấp huyện",
+     "moi": "Quyết định đầu tư hoặc danh mục HĐND tỉnh thông qua"
+    }
    },
    {
     "chu_de": "Quy hoạch, kế hoạch sử dụng đất",
@@ -163,7 +192,11 @@
     "muc": "Cao",
     "y_nghia": "Sự phù hợp quy hoạch của khu đất sẽ xét theo quy hoạch tỉnh và quy hoạch chung, thay vì kế hoạch sử dụng đất hằng năm.",
     "viec_can_lam": "Kiểm tra khu đất của dự án trong hồ sơ điều chỉnh quy hoạch tỉnh và quy hoạch chung cấp xã.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Lập ở nhiều cấp",
+     "moi": "Không lập riêng cấp tỉnh, cấp xã"
+    }
    },
    {
     "chu_de": "Hiệu lực thông báo thu hồi đất",
@@ -181,7 +214,11 @@
     "muc": "Trung bình",
     "y_nghia": "Tránh khoảng trống pháp lý khi GPMB kéo dài hơn một năm.",
     "viec_can_lam": "Đặt nhắc việc trước ngày thông báo thu hồi đất hết hiệu lực.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "12 tháng",
+     "moi": "12 tháng, gia hạn thêm tối đa 12 tháng"
+    }
    },
    {
     "chu_de": "Thu hồi đất trước khi duyệt phương án bồi thường",
@@ -199,7 +236,11 @@
     "muc": "Trung bình",
     "y_nghia": "Có thể rút ngắn đường găng GPMB khi đồng thuận cao.",
     "viec_can_lam": "Lập hồ sơ chứng minh tỷ lệ đồng ý ngay từ bước niêm yết.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Duyệt phương án trước, thu hồi sau",
+     "moi": "Được thu hồi trước trong 3 trường hợp"
+    }
    },
    {
     "chu_de": "Tỷ lệ bồi thường về đất",
@@ -217,7 +258,11 @@
     "muc": "Trung bình",
     "y_nghia": "Địa phương có thể quy định mức bồi thường cao hơn giá tính theo bảng giá nhân hệ số, làm tăng chi phí GPMB.",
     "viec_can_lam": "Dự phòng chi phí GPMB theo tỷ lệ lớn hơn 01 cho đến khi tỉnh ban hành quy định.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "Không thấp hơn 1 lần"
+    }
    },
    {
     "chu_de": "Đấu thầu lựa chọn nhà đầu tư có sử dụng đất",
@@ -235,7 +280,11 @@
     "muc": "Trung bình",
     "y_nghia": "HĐND cấp tỉnh quyết định dự án nào đấu thầu. Trường hợp còn lại từ quỹ đất Nhà nước thu hồi về nguyên tắc phải đấu giá.",
     "viec_can_lam": "Theo dõi tiêu chí và danh mục đấu thầu của HĐND cấp tỉnh.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Theo Điều 126; GPMB trong 36 tháng",
+     "moi": "HĐND tỉnh quyết định danh mục đấu thầu"
+    }
    },
    {
     "chu_de": "Đấu giá không thành lần thứ hai",
@@ -253,7 +302,11 @@
     "muc": "Trung bình",
     "y_nghia": "Thêm cơ hội tiếp cận quỹ đất đấu giá không thành.",
     "viec_can_lam": "Theo dõi nghị định vì điều kiện cụ thể do Chính phủ quy định.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Giao không đấu giá trong 12 tháng",
+     "moi": "Không nêu giới hạn 12 tháng"
+    }
    },
    {
     "chu_de": "Tổ chức kinh tế có vốn nước ngoài nhận chuyển nhượng dự án bất động sản",
@@ -271,7 +324,11 @@
     "muc": "Cao",
     "y_nghia": "Giảm rủi ro phát sinh nghĩa vụ tài chính đất đai trong giao dịch M&A dự án có bên mua là doanh nghiệp FDI.",
     "viec_can_lam": "Đưa nội dung này vào danh mục thẩm định pháp lý và mô hình tài chính của giao dịch M&A.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "Giao đất trực tiếp, không tính lại tiền đất"
+    }
    },
    {
     "chu_de": "Thời hạn và gia hạn sử dụng đất dự án",
@@ -289,7 +346,11 @@
     "muc": "Cao",
     "y_nghia": "Vị thế của người đang sử dụng đất tốt hơn khi hết hạn thuê.",
     "viec_can_lam": "Lập danh sách đất thuê hết hạn trong 5 năm tới. Vẫn giữ mốc nộp hồ sơ trước 06 tháng cho đến khi có nghị định.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "50–70 năm; nộp hồ sơ trước 6 tháng",
+     "moi": "50–70 năm; được đề xuất dự án mới nếu quy hoạch đổi"
+    }
    },
    {
     "chu_de": "Miễn, giảm tiền đất với đất thương mại, dịch vụ",
@@ -307,7 +368,11 @@
     "muc": "Cao",
     "y_nghia": "Mô hình tài chính của dự án thương mại, dịch vụ không nên tính ưu đãi tiền đất nếu chưa có căn cứ ở luật khác.",
     "viec_can_lam": "Rà soát ưu đãi tiền thuê đất đang hưởng và căn cứ pháp lý của từng dự án.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "Không miễn, giảm cho đất thương mại, dịch vụ"
+    }
    }
   ],
   "chuyen_tiep": [
@@ -411,7 +476,11 @@
     "muc": "Cao",
     "y_nghia": "Không còn chỗ cho các khoản giữ chỗ, booking trước thời điểm đủ điều kiện mở bán.",
     "viec_can_lam": "Rà soát mẫu thỏa thuận giữ chỗ, hợp đồng môi giới và kế hoạch dòng tiền bán hàng.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Cọc tối đa 5%",
+     "moi": "Cấm mọi khoản thu trước khi đủ điều kiện; cọc tối đa 5%"
+    }
    },
    {
     "chu_de": "Chuyển nhượng dự án đang thế chấp",
@@ -429,7 +498,11 @@
     "muc": "Cao",
     "y_nghia": "Rút ngắn cấu trúc giao dịch M&A dự án có vay vốn, giảm nhu cầu vốn cầu nối để giải chấp.",
     "viec_can_lam": "Bổ sung phương án ba bên với ngân hàng vào cấu trúc giao dịch.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Phải giải chấp trước",
+     "moi": "Không cần giải chấp trong 2 trường hợp"
+    }
    },
    {
     "chu_de": "Thẩm quyền cho phép chuyển nhượng dự án",
@@ -447,7 +520,11 @@
     "muc": "Cao",
     "y_nghia": "Thẩm quyền chuyển từ tập thể UBND sang cá nhân Chủ tịch UBND cấp tỉnh.",
     "viec_can_lam": "Xác định dự án thuộc nhánh nào trước khi lập kế hoạch chuyển nhượng.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Thủ tướng hoặc UBND tỉnh",
+     "moi": "Theo thủ tục đầu tư hoặc Chủ tịch UBND tỉnh"
+    }
    },
    {
     "chu_de": "Vốn chủ sở hữu của tổ chức kinh doanh theo dự án",
@@ -465,7 +542,11 @@
     "muc": "Trung bình",
     "y_nghia": "Ngưỡng vốn không đổi.",
     "viec_can_lam": "Kiểm tra vốn chủ sở hữu theo từng dự án khi doanh nghiệp làm nhiều dự án cùng lúc.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "20% (dưới 20 ha), 15% (từ 20 ha)",
+     "moi": "Giữ 20% và 15%; thêm trần dư nợ, trái phiếu"
+    }
    },
    {
     "chu_de": "Trả lời về điều kiện mở bán nhà hình thành trong tương lai",
@@ -483,7 +564,11 @@
     "muc": "Trung bình",
     "y_nghia": "Rút ngắn gần một nửa thời gian chờ mở bán.",
     "viec_can_lam": "Cập nhật thời lượng thủ tục trong tiến độ.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "15 ngày",
+     "moi": "8 ngày"
+    }
    },
    {
     "chu_de": "Thanh toán theo tiến độ",
@@ -501,7 +586,11 @@
     "muc": "Cao",
     "y_nghia": "Doanh nghiệp FDI bị giới hạn thu 50% trước bàn giao, ảnh hưởng dòng tiền.",
     "viec_can_lam": "Kiểm tra lịch thanh toán trong mô hình tài chính theo loại hình chủ đầu tư.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Trả nốt khi có Giấy chứng nhận",
+     "moi": "30% – 70% (FDI 50%) – 95%"
+    }
    },
    {
     "chu_de": "Bảo lãnh nghĩa vụ tài chính",
@@ -519,7 +608,11 @@
     "muc": "Trung bình",
     "y_nghia": "Thời điểm thu tiền gắn với việc phát hành thư bảo lãnh.",
     "viec_can_lam": "Đưa bước phát hành thư bảo lãnh vào quy trình thu tiền.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Có bảo lãnh trước khi bán",
+     "moi": "Chỉ thu tiền sau khi khách nhận thư bảo lãnh"
+    }
    },
    {
     "chu_de": "Chuyển nhượng hợp đồng mua nhà có sẵn",
@@ -537,7 +630,11 @@
     "muc": "Trung bình",
     "y_nghia": "Tăng thanh khoản. Hợp đồng ký trước 01/7/2027 không thuộc diện chuyển nhượng theo luật cũ thì vẫn không được chuyển nhượng.",
     "viec_can_lam": "Rà soát điều khoản chuyển nhượng trong hợp đồng mẫu.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Chưa bao gồm nhà có sẵn",
+     "moi": "Được chuyển nhượng hợp đồng nhà có sẵn"
+    }
    },
    {
     "chu_de": "Mã định danh điện tử của bất động sản",
@@ -555,7 +652,11 @@
     "muc": "Trung bình",
     "y_nghia": "Thêm một dữ liệu bắt buộc trong hợp đồng và hồ sơ giao dịch.",
     "viec_can_lam": "Bổ sung trường mã định danh vào hệ thống dữ liệu dự án.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Quy định chung về dữ liệu",
+     "moi": "Phải dùng mã định danh khi giao dịch"
+    }
    }
   ],
   "chuyen_tiep": [
@@ -625,7 +726,11 @@
     "muc": "Cao",
     "y_nghia": "Nghĩa vụ mở rộng sang nhà ở cho thuê. Chưa có tỷ lệ cụ thể.",
     "viec_can_lam": "Chạy kịch bản tỷ lệ quỹ đất trong mô hình tài chính; theo dõi nghị định.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Dành quỹ đất nhà ở xã hội",
+     "moi": "Thêm nhà ở cho thuê; tỷ lệ chờ nghị định"
+    }
    },
    {
     "chu_de": "Nhà ở cho thuê",
@@ -643,7 +748,11 @@
     "muc": "Trung bình",
     "y_nghia": "Mở thêm phân khúc đầu tư. Luật Đất đai mới cho giao đất không đấu giá, đấu thầu với nhà đầu tư được chọn làm nhà ở cho thuê.",
     "viec_can_lam": "Đánh giá cơ hội cùng điểm n khoản 3 Điều 55 Luật Đất đai 47/2026/QH16.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "Có chương riêng, hai nguồn vốn"
+    }
    },
    {
     "chu_de": "Bán lại nhà ở xã hội",
@@ -661,7 +770,11 @@
     "muc": "Trung bình",
     "y_nghia": "Giảm động cơ mua đầu cơ, có thể ảnh hưởng sức mua.",
     "viec_can_lam": "Cập nhật nội dung tư vấn và hợp đồng nhà ở xã hội.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Sau 5 năm bán tự do",
+     "moi": "Sau 5 năm vẫn chỉ bán cho người đủ điều kiện"
+    }
    },
    {
     "chu_de": "Cho thuê căn hộ để lưu trú ngắn ngày",
@@ -679,7 +792,11 @@
     "muc": "Trung bình",
     "y_nghia": "Có cơ sở pháp lý cho mô hình lưu trú trong chung cư.",
     "viec_can_lam": "Chờ quy chế trước khi đưa vào phương án khai thác.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Cấm",
+     "moi": "Cho phép có điều kiện"
+    }
    },
    {
     "chu_de": "Chỗ để xe ô tô trong chung cư",
@@ -697,7 +814,11 @@
     "muc": "Trung bình",
     "y_nghia": "Ảnh hưởng doanh thu bán chỗ để xe và diện tích hầm.",
     "viec_can_lam": "Tính lại phương án kinh doanh tầng hầm.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Người mua quyết định mua hoặc thuê",
+     "moi": "Theo quy chuẩn thì thuộc sở hữu chung"
+    }
    },
    {
     "chu_de": "Nhà chung cư hết thời hạn sử dụng",
@@ -715,7 +836,11 @@
     "muc": "Thấp",
     "y_nghia": "Tác động chủ yếu đến dự án cải tạo chung cư cũ.",
     "viec_can_lam": "Xem xét khi nghiên cứu dự án cải tạo chung cư.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Theo hồ sơ thiết kế và kiểm định",
+     "moi": "Làm rõ quyền xây lại trên đất cũ"
+    }
    }
   ],
   "chuyen_tiep": [
@@ -791,7 +916,11 @@
     "muc": "Cao",
     "y_nghia": "Dự án chậm tiến độ có thể chịu đồng thời thuế suất 0,2% và khoản tiền sử dụng đất, tiền thuê đất tăng thêm theo khoản 6 Điều 72 Luật Đất đai mới. Mức 0,2% gấp khoảng 6,7 lần mức 0,03% của đất kinh doanh. Ví dụ minh họa: 10.000 m2, giá đất 20 triệu đồng/m2, thuế tăng từ 60 triệu lên 400 triệu đồng mỗi năm.",
     "viec_can_lam": "Rà soát các khu đất chưa đưa vào sử dụng hoặc chậm so với chủ trương đầu tư, IRC. Điều chỉnh tiến độ hoặc phân kỳ trước 01/7/2027. Theo dõi hướng dẫn về cách xác định đất bỏ hoang và cách tính khi áp dụng cả hai khoản.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "0,15%",
+     "moi": "0,2%, gồm cả dự án chậm tiến độ"
+    }
    },
    {
     "chu_de": "Đất dự án đầu tư phân kỳ",
@@ -810,7 +939,11 @@
     "muc": "Cao",
     "y_nghia": "Văn bản phê duyệt phân kỳ là căn cứ để không bị áp mức 0,2%.",
     "viec_can_lam": "Bảo đảm chủ trương đầu tư hoặc IRC ghi rõ phân kỳ và mốc từng giai đoạn; lưu hồ sơ để giải trình với cơ quan thuế.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "0,03%",
+     "moi": "Giữ 0,03% nếu phân kỳ đã được duyệt"
+    }
    },
    {
     "chu_de": "Diện tích đất tính thuế",
@@ -829,7 +962,11 @@
     "muc": "Trung bình",
     "y_nghia": "Phần đất chưa khai thác trong khu đất cũng thuộc diện tích tính thuế.",
     "viec_can_lam": "Đối chiếu diện tích kê khai thuế với diện tích trên quyết định giao đất, hợp đồng thuê đất.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Diện tích thực tế sử dụng",
+     "moi": "Tính cả diện tích bỏ hoang"
+    }
    },
    {
     "chu_de": "Chu kỳ ổn định giá đất tính thuế",
@@ -848,7 +985,11 @@
     "muc": "Cao",
     "y_nghia": "Tiền thuế theo sát bảng giá đất hơn. Mốc này trùng với thời điểm áp dụng bảng giá đất theo Luật Đất đai mới.",
     "viec_can_lam": "Dự phòng tiền thuế tăng từ năm 2028 trong ngân sách vận hành và mô hình tài chính.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Ổn định 5 năm",
+     "moi": "Ổn định 3 năm, từ 2028"
+    }
    },
    {
     "chu_de": "Đất sản xuất, kinh doanh phi nông nghiệp",
@@ -867,7 +1008,11 @@
     "muc": "Trung bình",
     "y_nghia": "Cơ sở thương mại, dịch vụ đang hoạt động đúng mục đích không bị tăng thuế suất. Tiền thuế vẫn có thể tăng do giá đất từ năm 2028.",
     "viec_can_lam": "Không cần làm thủ tục riêng do thay đổi thuế suất.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "0,03%",
+     "moi": "Giữ 0,03%"
+    }
    },
    {
     "chu_de": "Đất sử dụng sai mục đích, đất lấn chiếm",
@@ -886,7 +1031,11 @@
     "muc": "Trung bình",
     "y_nghia": "Nộp thuế không phải là căn cứ công nhận quyền sử dụng đất hợp pháp.",
     "viec_can_lam": "Khi thẩm định M&A, kiểm tra mục đích sử dụng thực tế và lịch sử nộp thuế của khu đất.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "0,15% và 0,2%",
+     "moi": "Giữ 0,15% và 0,2%"
+    }
    },
    {
     "chu_de": "Trường hợp miễn thuế",
@@ -905,7 +1054,11 @@
     "muc": "Thấp",
     "y_nghia": "Có lợi cho dự án có hợp phần trường học.",
     "viec_can_lam": "Tách diện tích đất giáo dục khi kê khai nếu dự án có hợp phần này.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "9 trường hợp",
+     "moi": "11 trường hợp, thêm đất giáo dục"
+    }
    },
    {
     "chu_de": "Cơ quan thuế và địa bàn tính hạn mức",
@@ -924,7 +1077,11 @@
     "muc": "Thấp",
     "y_nghia": "Điều chỉnh theo mô hình chính quyền địa phương hai cấp.",
     "viec_can_lam": "Xác định cơ quan thuế cơ sở quản lý từng khu đất.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Cấp huyện",
+     "moi": "Thuế cơ sở; xã, phường, đặc khu"
+    }
    }
   ],
   "chuyen_tiep": [
@@ -999,7 +1156,11 @@
     "y_nghia": "Mỗi dự án chỉ qua một lần kiểm soát của cơ quan chuyên môn trước khởi công, rút ngắn đường găng pháp lý.",
     "viec_can_lam": "Xác định dự án thuộc diện thẩm định báo cáo nghiên cứu khả thi hay diện xin giấy phép ngay từ đầu.",
     "xac_nhan": null,
-    "hieu_luc": "2026-01-01"
+    "hieu_luc": "2026-01-01",
+    "tom_tat": {
+     "cu": "Miễn khi thiết kế đã thẩm định",
+     "moi": "Miễn khi báo cáo khả thi đã thẩm định"
+    }
    },
    {
     "chu_de": "Thẩm định thiết kế sau thiết kế cơ sở",
@@ -1017,7 +1178,11 @@
     "muc": "Cao",
     "y_nghia": "Giảm một thủ tục nhưng tăng trách nhiệm pháp lý của chủ đầu tư về chất lượng thiết kế.",
     "viec_can_lam": "Bổ sung quy trình thẩm định nội bộ và điều khoản trách nhiệm của tư vấn thiết kế, thẩm tra.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Cơ quan chuyên môn thẩm định",
+     "moi": "Bãi bỏ, chủ đầu tư tự chịu trách nhiệm"
+    }
    },
    {
     "chu_de": "Nội dung thẩm định báo cáo nghiên cứu khả thi",
@@ -1035,7 +1200,11 @@
     "muc": "Cao",
     "y_nghia": "Hồ sơ thẩm định tập trung vào an toàn và quy hoạch.",
     "viec_can_lam": "Chuẩn bị kỹ phần phù hợp quy hoạch, đấu nối hạ tầng và PCCC.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Phạm vi rộng",
+     "moi": "Chỉ an toàn, PCCC, quy chuẩn, quy hoạch, hạ tầng"
+    }
    },
    {
     "chu_de": "Sửa chữa, cải tạo công trình",
@@ -1054,7 +1223,11 @@
     "y_nghia": "Thuận lợi cho việc cải tạo mặt bằng bán lẻ, cửa hàng hiện hữu.",
     "viec_can_lam": "Lập danh mục kiểm tra ba điều kiện trước mỗi đợt cải tạo; lưu bằng chứng đã gửi thông báo.",
     "xac_nhan": null,
-    "hieu_luc": "2026-01-01"
+    "hieu_luc": "2026-01-01",
+    "tom_tat": {
+     "cu": "Nhiều trường hợp phải xin phép",
+     "moi": "Miễn nếu đủ 3 điều kiện; gửi thông báo"
+    }
    },
    {
     "chu_de": "Thời hạn cấp giấy phép xây dựng",
@@ -1072,7 +1245,11 @@
     "muc": "Trung bình",
     "y_nghia": "Rút ngắn thời gian chờ cấp phép.",
     "viec_can_lam": "Cập nhật thời lượng thủ tục trong tiến độ dự án.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "20 ngày; nhà ở 15 ngày",
+     "moi": "10 ngày làm việc; nhà ở 7 ngày làm việc"
+    }
    },
    {
     "chu_de": "Thẩm tra thiết kế",
@@ -1090,7 +1267,11 @@
     "muc": "Trung bình",
     "y_nghia": "Phần lớn trung tâm thương mại thuộc diện thẩm định PCCC nên cần thẩm tra thiết kế.",
     "viec_can_lam": "Đưa chi phí và thời gian thẩm tra vào kế hoạch.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "Bắt buộc nếu thuộc diện thẩm định PCCC"
+    }
    },
    {
     "chu_de": "Chứng chỉ năng lực của doanh nghiệp xây dựng",
@@ -1108,7 +1289,11 @@
     "muc": "Trung bình",
     "y_nghia": "Không còn dùng chứng chỉ năng lực để sàng lọc nhà thầu.",
     "viec_can_lam": "Tự xây dựng tiêu chí năng lực, kinh nghiệm trong hồ sơ mời thầu.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Phải có chứng chỉ năng lực",
+     "moi": "Bỏ chứng chỉ năng lực của tổ chức"
+    }
    },
    {
     "chu_de": "Bất khả kháng và hoàn cảnh thay đổi cơ bản",
@@ -1126,7 +1311,11 @@
     "muc": "Cao",
     "y_nghia": "Có căn cứ rõ hơn để điều chỉnh giá, tiến độ hợp đồng khi chính sách thay đổi.",
     "viec_can_lam": "Rà soát điều khoản bất khả kháng, điều chỉnh hợp đồng trong mẫu hợp đồng xây dựng.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Chưa liệt kê cụ thể",
+     "moi": "Liệt kê rõ, gồm cả thay đổi chính sách"
+    }
    },
    {
     "chu_de": "Quản lý trật tự xây dựng",
@@ -1144,7 +1333,11 @@
     "muc": "Trung bình",
     "y_nghia": "Cấp xã là đầu mối kiểm tra tại công trường.",
     "viec_can_lam": "Gửi thông báo khởi công đúng cơ quan và lưu bằng chứng.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "Từ thông báo khởi công đến khi bàn giao"
+    }
    }
   ],
   "chuyen_tiep": [
@@ -1213,7 +1406,11 @@
     "y_nghia": "Giảm rủi ro dự án bị ách tắc vì phải phù hợp đồng thời nhiều quy hoạch.",
     "viec_can_lam": "Xác định rõ quy hoạch dùng làm căn cứ trong hồ sơ đề nghị chấp thuận chủ trương đầu tư.",
     "xac_nhan": null,
-    "hieu_luc": "2025-12-10"
+    "hieu_luc": "2025-12-10",
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "Chỉ xét theo một quy hoạch"
+    }
    },
    {
     "chu_de": "Thẩm quyền phê duyệt quy hoạch tỉnh",
@@ -1231,7 +1428,11 @@
     "muc": "Cao",
     "y_nghia": "Việc cập nhật dự án vào quy hoạch tỉnh được giải quyết tại địa phương, nhanh hơn trước.",
     "viec_can_lam": "Làm việc với Sở chủ trì để đưa khu đất, dự án vào kỳ điều chỉnh quy hoạch tỉnh.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Thủ tướng",
+     "moi": "Chủ tịch UBND cấp tỉnh"
+    }
    },
    {
     "chu_de": "Điều chỉnh quy hoạch theo thủ tục rút gọn",
@@ -1249,7 +1450,11 @@
     "muc": "Cao",
     "y_nghia": "Có đường xử lý khi quy hoạch mâu thuẫn với dự án.",
     "viec_can_lam": "Xác định căn cứ thuộc nhóm nào trước khi kiến nghị điều chỉnh.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "5 nhóm căn cứ, gồm mâu thuẫn quy hoạch"
+    }
    },
    {
     "chu_de": "Xử lý mâu thuẫn giữa các quy hoạch",
@@ -1267,7 +1472,11 @@
     "muc": "Cao",
     "y_nghia": "Có căn cứ xác định quy hoạch được thực hiện khi khu đất vướng nhiều quy hoạch.",
     "viec_can_lam": "Lập bảng đối chiếu khu đất với từng quy hoạch trong thẩm định pháp lý.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "Quy định rõ quy hoạch nào phải điều chỉnh"
+    }
    },
    {
     "chu_de": "Lập và phê duyệt đồng thời các quy hoạch",
@@ -1285,7 +1494,11 @@
     "muc": "Trung bình",
     "y_nghia": "Giảm thời gian chờ quy hoạch cấp trên.",
     "viec_can_lam": "Theo dõi tiến độ quy hoạch vùng nếu quy hoạch tỉnh đang chờ phê duyệt.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "Lần lượt từ trên xuống",
+     "moi": "Lập đồng thời"
+    }
    },
    {
     "chu_de": "Hệ thống quy hoạch và số quy hoạch ngành",
@@ -1303,7 +1516,11 @@
     "muc": "Trung bình",
     "y_nghia": "Ít tầng quy hoạch phải đối chiếu hơn.",
     "viec_can_lam": "Cập nhật danh mục quy hoạch cần kiểm tra trong thẩm định pháp lý.",
-    "xac_nhan": null
+    "xac_nhan": null,
+    "tom_tat": {
+     "cu": "78 quy hoạch ngành",
+     "moi": "49 quy hoạch"
+    }
    },
    {
     "chu_de": "Bỏ quy hoạch sử dụng đất cấp tỉnh",
@@ -1324,7 +1541,11 @@
     "y_nghia": "Thống nhất với Luật Đất đai mới: chỉ tiêu sử dụng đất nằm trong quy hoạch tỉnh.",
     "viec_can_lam": "Kiểm tra khu đất trong hồ sơ điều chỉnh quy hoạch tỉnh trước 01/7/2027.",
     "xac_nhan": null,
-    "hieu_luc": "2027-07-01"
+    "hieu_luc": "2027-07-01",
+    "tom_tat": {
+     "cu": "Còn nhắc đến",
+     "moi": "Bỏ, theo Luật Đất đai mới"
+    }
    }
   ],
   "chuyen_tiep": [
@@ -1404,7 +1625,11 @@
     "y_nghia": "Ngoại lệ trước đây mang tính định tính, nay có trần 18 lần và ngưỡng diện tích 3,5 ha. Lô nhỏ hơn 3,5 ha không còn cơ sở vượt 13 lần.",
     "viec_can_lam": "Kiểm tra hệ số sử dụng đất trong phương án quy hoạch chưa được phê duyệt.",
     "xac_nhan": null,
-    "hieu_luc": "2027-01-01"
+    "hieu_luc": "2027-01-01",
+    "tom_tat": {
+     "cu": "13 lần, có ngoại lệ điểm nhấn",
+     "moi": "13 lần; tối đa 18 lần nếu lô từ 3,5 ha"
+    }
    },
    {
     "chu_de": "Mật độ xây dựng lô đất thương mại, dịch vụ",
@@ -1425,7 +1650,11 @@
     "y_nghia": "Cơ sở thương mại thấp tầng trên lô lớn khoảng 3,5 ha trở lên có trần mật độ 65%.",
     "viec_can_lam": "Tính lại diện tích xây dựng tối đa của từng khu đất dự kiến theo Bảng 10.",
     "xac_nhan": null,
-    "hieu_luc": "2027-01-01"
+    "hieu_luc": "2027-01-01",
+    "tom_tat": {
+     "cu": "Bảng 2.10 (chưa đối chiếu)",
+     "moi": "40–80% theo chiều cao và diện tích lô"
+    }
    },
    {
     "chu_de": "Cây xanh trong lô đất",
@@ -1446,7 +1675,11 @@
     "y_nghia": "Công trình dịch vụ cao từ 16 m phải dành 20% lô đất trồng cây xanh, ảnh hưởng bố trí bãi xe mặt đất. Kho tàng cũng phải đạt 20%.",
     "viec_can_lam": "Kiểm tra tổng mặt bằng của trung tâm thương mại và kho phân phối.",
     "xac_nhan": null,
-    "hieu_luc": "2027-01-01"
+    "hieu_luc": "2027-01-01",
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "20% với dịch vụ cao từ 16 m và kho"
+    }
    },
    {
     "chu_de": "Chỗ đỗ xe ô tô",
@@ -1467,7 +1700,11 @@
     "y_nghia": "Chỉ tiêu cho trung tâm thương mại không đổi. Siêu thị không được nêu tên riêng trong bảng, cần xác định thuộc nhóm nào.",
     "viec_can_lam": "Hỏi cơ quan thẩm định cách xếp nhóm đối với siêu thị, trung tâm bán buôn trước khi chốt thiết kế.",
     "xac_nhan": null,
-    "hieu_luc": "2027-01-01"
+    "hieu_luc": "2027-01-01",
+    "tom_tat": {
+     "cu": "1 chỗ/100 m² sàn",
+     "moi": "Giữ 1 chỗ/100 m² sàn"
+    }
    },
    {
     "chu_de": "Trạm sạc xe điện tại bãi đỗ xe",
@@ -1488,7 +1725,11 @@
     "y_nghia": "Phát sinh công suất điện và giải pháp PCCC cho khu vực sạc.",
     "viec_can_lam": "Dự phòng công suất điện và vị trí trạm sạc ngay từ bước quy hoạch chi tiết.",
     "xac_nhan": null,
-    "hieu_luc": "2027-01-01"
+    "hieu_luc": "2027-01-01",
+    "tom_tat": {
+     "cu": "Chưa đối chiếu",
+     "moi": "Bãi xe độc lập phải có trụ sạc"
+    }
    },
    {
     "chu_de": "Cây xanh công cộng ngoài đơn vị ở",
@@ -1509,7 +1750,11 @@
     "y_nghia": "Mức tối thiểu tại đô thị đặc biệt và loại I, II giảm so với trước. Quy hoạch của địa phương có thể yêu cầu cao hơn.",
     "viec_can_lam": "Đối chiếu với chỉ tiêu trong quy hoạch chung của địa phương, không chỉ dùng mức tối thiểu.",
     "xac_nhan": null,
-    "hieu_luc": "2027-01-01"
+    "hieu_luc": "2027-01-01",
+    "tom_tat": {
+     "cu": "4–7 m²/người theo loại đô thị",
+     "moi": "Tối thiểu 5 m²/người"
+    }
    },
    {
     "chu_de": "Công trình sử dụng năng lượng hiệu quả",
@@ -1530,7 +1775,11 @@
     "y_nghia": "Ảnh hưởng cả thiết kế lẫn chi phí vận hành của trung tâm thương mại, kể cả khi cải tạo cửa hàng hiện hữu.",
     "viec_can_lam": "Đưa yêu cầu vào nhiệm vụ thiết kế và gói cơ điện của dự án khởi công, cải tạo sau 01/02/2027.",
     "xac_nhan": null,
-    "hieu_luc": "2027-02-01"
+    "hieu_luc": "2027-02-01",
+    "tom_tat": {
+     "cu": "QCVN 09:2017/BXD",
+     "moi": "Từ 2.500 m² sàn; thêm đo đếm khi vận hành"
+    }
    },
    {
     "chu_de": "Khu để xe điện, sạc và đổi pin trong nhà chung cư",
@@ -1551,7 +1800,11 @@
     "y_nghia": "Áp dụng cả với chung cư hiện hữu. Đã có hiệu lực.",
     "viec_can_lam": "Với chung cư, tổ hợp hỗn hợp đang khai thác: hoàn thành rà soát trong 06 tháng kể từ 15/12/2026.",
     "xac_nhan": null,
-    "hieu_luc": "2026-12-15"
+    "hieu_luc": "2026-12-15",
+    "tom_tat": {
+     "cu": "Chưa có yêu cầu riêng",
+     "moi": "Khu sạc là khoang cháy riêng"
+    }
    },
    {
     "chu_de": "An toàn cháy cho nhà và công trình",
@@ -1572,7 +1825,11 @@
     "y_nghia": "Dự án có thời gian thiết kế kéo dài có thể gặp thay đổi quy chuẩn giữa chừng.",
     "viec_can_lam": "Tiếp tục áp dụng bản hiện hành. Theo dõi dự thảo và quy định chuyển tiếp khi ban hành.",
     "xac_nhan": null,
-    "hieu_luc": ""
+    "hieu_luc": "",
+    "tom_tat": {
+     "cu": "QCVN 06:2022 và Sửa đổi 1:2023",
+     "moi": "Dự thảo, chưa ban hành"
+    }
    }
   ],
   "chuyen_tiep": [

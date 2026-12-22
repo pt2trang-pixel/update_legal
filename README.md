@@ -72,3 +72,4 @@ Nội dung nằm trong `web/data/so-sanh.json`. Mỗi luật có hai danh sách:
 - Khi đã đọc văn bản gốc và xác nhận một dòng, đổi `"xac_nhan": null` thành `"xac_nhan": "Họ tên, 05/01/2027"`.
 - Thêm luật mới: sao chép một khối luật, đổi `id`, rồi thêm `"so_sanh": "id-do"` vào văn bản tương ứng trong `van-ban.json`.
 - Nếu một dòng có ngày hiệu lực khác mốc chung của luật, thêm `"hieu_luc": "2027-07-01"` vào dòng đó.
+- Bảng tổng hợp lấy từ `tom_tat` (`cu`, `moi`: mỗi bên một câu ngắn). Màu theo `thay_doi`, chỉ nhận: `Siết chặt` (đỏ), `Nới lỏng` (xanh lá), `Cơ chế mới` (xanh dương), `Giữ hoặc điều chỉnh nhẹ` (xám), `Dự thảo` (tím).
